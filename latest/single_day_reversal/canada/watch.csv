@@ -1,1 +1,2 @@
 symbol,market,status,delay,entry_price,stop,risk_pct,target_1R,target_2R,both_highs,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score
+EMA.TO,CANADA,WATCH,0,,72.41999816894531,,,,,False,2026-11-30,72.94000244140625,73.08999633789062,72.41999816894531,74.83000183105469,0.7761279008859232,0.37313534810631077,1.3849237519976163,True,False,False,6
