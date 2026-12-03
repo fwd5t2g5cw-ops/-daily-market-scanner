@@ -1105,6 +1105,7 @@ US,PTC,2026-10-09,196.05,2026-10-22,2026-11-11,196.14,2026-12-03,196.88,0.42,NAS
 US,BNS,2026-08-28,94.96,2026-08-28,2026-09-21,95.34,2026-09-21,95.34,0.4,NYSE:BNS,https://www.tradingview.com/chart/?symbol=NYSE%3ABNS
 US,BML-PL,2026-10-02,19.97,2026-10-02,2026-10-02,20.05,2026-10-02,20.05,0.4,NYSE:BML-PL,https://www.tradingview.com/chart/?symbol=NYSE%3ABML-PL
 Canada,THNC.TO,2026-11-24,2.5,2026-11-24,2026-12-01,2.51,2026-12-01,2.51,0.4,TSX:THNC,https://www.tradingview.com/chart/?symbol=TSX%3ATHNC
+HK,1065.HK,2026-12-02,3.87,2026-12-02,2026-12-04,3.885,2026-12-04,3.885,0.39,HKEX:1065,https://www.tradingview.com/chart/?symbol=HKEX%3A1065
 US,GLOP-PB,2026-11-03,26.23,2026-11-03,2026-11-13,26.3,2026-12-01,26.33,0.38,NYSE:GLOP-PB,https://www.tradingview.com/chart/?symbol=NYSE%3AGLOP-PB
 US,SLMBP,2026-09-17,74.0,2026-09-17,2026-09-17,74.281,2026-09-17,74.281,0.38,NASDAQ:SLMBP,https://www.tradingview.com/chart/?symbol=NASDAQ%3ASLMBP
 Canada,WDO.TO,2026-08-23,36.47,2026-08-26,2026-09-25,36.61,2026-09-25,36.61,0.38,TSX:WDO,https://www.tradingview.com/chart/?symbol=TSX%3AWDO
@@ -1231,6 +1232,7 @@ US,OGC,2026-09-10,30.29,2026-09-10,,,2026-09-11,30.2,-0.3,NYSE:OGC,https://www.t
 Canada,SEA.TO,2026-08-24,47.45,2026-08-24,,,2026-08-28,47.31,-0.3,TSX:SEA,https://www.tradingview.com/chart/?symbol=TSX%3ASEA
 US,PBA,2026-10-30,51.52,2026-11-02,,,2026-10-30,51.36,-0.31,NYSE:PBA,https://www.tradingview.com/chart/?symbol=NYSE%3APBA
 US,AEE,2026-11-09,115.31,2026-11-13,,,2026-11-27,114.95,-0.31,NYSE:AEE,https://www.tradingview.com/chart/?symbol=NYSE%3AAEE
+HK,0012.HK,2026-12-04,29.492,2026-12-04,,,2026-12-04,29.4,-0.31,HKEX:0012,https://www.tradingview.com/chart/?symbol=HKEX%3A0012
 US,PRGO,2026-09-02,17.02,2026-11-10,,,2026-11-18,16.965,-0.32,NYSE:PRGO,https://www.tradingview.com/chart/?symbol=NYSE%3APRGO
 US,KTB,2026-11-18,83.95,2026-11-18,,,2026-11-27,83.68,-0.32,NYSE:KTB,https://www.tradingview.com/chart/?symbol=NYSE%3AKTB
 HK,3998.HK,2026-11-13,4.635,2026-11-13,,,2026-11-18,4.62,-0.32,HKEX:3998,https://www.tradingview.com/chart/?symbol=HKEX%3A3998
@@ -1261,7 +1263,6 @@ US,EPR-PG,2026-08-28,21.55,2026-08-28,,,2026-08-28,21.465,-0.39,NYSE:EPR-PG,http
 US,VAC,2026-09-03,119.051,2026-10-29,,,2026-11-03,118.59,-0.39,NYSE:VAC,https://www.tradingview.com/chart/?symbol=NYSE%3AVAC
 US,TFSL,2026-08-20,17.99,2026-08-20,,,2026-08-26,17.92,-0.39,NASDAQ:TFSL,https://www.tradingview.com/chart/?symbol=NASDAQ%3ATFSL
 US,INFY,2026-12-03,12.81,2026-12-03,,,2026-12-03,12.76,-0.39,NYSE:INFY,https://www.tradingview.com/chart/?symbol=NYSE%3AINFY
-HK,1065.HK,2026-12-02,3.87,2026-12-02,,,2026-12-03,3.855,-0.39,HKEX:1065,https://www.tradingview.com/chart/?symbol=HKEX%3A1065
 US,MBWM,2026-08-24,62.39,2026-08-24,,,2026-09-04,62.14,-0.4,NASDAQ:MBWM,https://www.tradingview.com/chart/?symbol=NASDAQ%3AMBWM
 US,OKE,2026-08-26,97.9,2026-08-26,,,2026-09-08,97.51,-0.4,NYSE:OKE,https://www.tradingview.com/chart/?symbol=NYSE%3AOKE
 US,FIVN,2026-08-28,34.64,2026-08-28,,,2026-09-17,34.5,-0.4,NASDAQ:FIVN,https://www.tradingview.com/chart/?symbol=NASDAQ%3AFIVN
