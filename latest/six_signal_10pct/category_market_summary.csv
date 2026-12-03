@@ -1,17 +1,17 @@
 category,category_label,market,signals,up10_count,down10_count,both_count
-entry_marker,Entry Marker,US,111,45,73,21
+entry_marker,Entry Marker,US,111,46,73,22
 entry_marker,Entry Marker,Canada,6,0,2,0
 entry_marker,Entry Marker,HK,9,4,6,3
 high_conviction,High Conviction Entry,US,57,25,38,12
-ready_now,Double Reclaim READY NOW,US,389,107,200,49
+ready_now,Double Reclaim READY NOW,US,395,113,207,51
 ready_now,Double Reclaim READY NOW,Canada,53,19,27,9
-ready_now,Double Reclaim READY NOW,HK,63,18,28,9
-reclaim_breakout,Reclaim Breakout,US,666,203,339,86
-reclaim_breakout,Reclaim Breakout,Canada,94,25,47,9
-reclaim_breakout,Reclaim Breakout,HK,112,32,51,17
-pre_entry,Pre-Entry Watch,US,1109,320,605,149
-pre_entry,Pre-Entry Watch,Canada,266,83,134,44
+ready_now,Double Reclaim READY NOW,HK,61,18,28,9
+reclaim_breakout,Reclaim Breakout,US,679,210,348,88
+reclaim_breakout,Reclaim Breakout,Canada,96,25,47,9
+reclaim_breakout,Reclaim Breakout,HK,111,32,51,17
+pre_entry,Pre-Entry Watch,US,1122,325,621,154
+pre_entry,Pre-Entry Watch,Canada,267,85,134,44
 pre_entry,Pre-Entry Watch,HK,125,37,62,18
-compression,Pre-Breakout Compression,US,440,87,181,20
-compression,Pre-Breakout Compression,Canada,104,23,25,9
+compression,Pre-Breakout Compression,US,446,87,187,20
+compression,Pre-Breakout Compression,Canada,105,23,27,10
 compression,Pre-Breakout Compression,HK,59,10,11,1
