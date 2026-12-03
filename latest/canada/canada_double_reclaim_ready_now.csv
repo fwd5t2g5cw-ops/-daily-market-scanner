@@ -1,1 +1,2 @@
 symbol,status,grade,quality_score,market_cap_cad,market_cap_cad_bn,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_xiu_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
+IFC.TO,READY_NOW,D,2,48500103120.0,48.5,276.28,270.46,273.871,275.835,0.717,3.76,9.06,20,-1.25,0,0,2,BOTH,True,True,True
