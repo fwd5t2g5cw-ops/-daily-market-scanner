@@ -1,12 +1,11 @@
 # US Volatility Compression — TradingView Links
 
-125 actionable pre-breakout candidates.
+126 actionable pre-breakout candidates.
 
 | Symbol | TradingView chart |
 |---|---|
 | QGEN | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AQGEN) |
 | CCC | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACCC) |
-| MDLZ | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMDLZ) |
 | PPL | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3APPL) |
 | MAR | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMAR) |
 | FTS | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AFTS) |
@@ -21,15 +20,15 @@
 | CUBE | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ACUBE) |
 | EXC | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AEXC) |
 | BDX | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ABDX) |
-| EXR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AEXR) |
+| MDLZ | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMDLZ) |
 | XEL | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AXEL) |
+| EXR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AEXR) |
 | NI | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ANI) |
 | SPNT | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASPNT) |
-| ATR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AATR) |
 | LH | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ALH) |
 | WMG | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AWMG) |
-| LUV | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ALUV) |
 | MANH | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMANH) |
+| LUV | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ALUV) |
 | TW | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ATW) |
 | CHH | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ACHH) |
 | LNT | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALNT) |
@@ -56,8 +55,8 @@
 | IHG | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AIHG) |
 | RPM | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ARPM) |
 | AAPL | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AAAPL) |
-| UDR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AUDR) |
 | VLTO | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AVLTO) |
+| UDR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AUDR) |
 | CCK | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ACCK) |
 | KTB | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AKTB) |
 | EMA | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AEMA) |
@@ -65,6 +64,8 @@
 | GSAT | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AGSAT) |
 | WM | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AWM) |
 | AJG | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AAJG) |
+| ATR | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AATR) |
+| EPC | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AEPC) |
 | DEO | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ADEO) |
 | SIGI | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASIGI) |
 | RSG | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ARSG) |
@@ -96,25 +97,25 @@
 | TM | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ATM) |
 | NGG | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ANGG) |
 | WELL | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AWELL) |
-| SKY | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASKY) |
 | DPZ | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ADPZ) |
 | ALRM | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AALRM) |
 | AON | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AAON) |
 | CB | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ACB) |
+| SKY | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASKY) |
 | ITW | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AITW) |
 | FMX | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AFMX) |
 | GHC | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AGHC) |
 | YUM | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AYUM) |
 | LPX | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ALPX) |
 | EIX | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AEIX) |
-| FSV | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFSV) |
-| RDY | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ARDY) |
-| SO | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASO) |
 | KIM | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3AKIM) |
+| FSV | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFSV) |
+| SO | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASO) |
+| RDY | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ARDY) |
 | CME | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACME) |
-| OMAB | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AOMAB) |
 | PRMB | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3APRMB) |
 | DRH | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3ADRH) |
+| OMAB | [Open chart](https://www.tradingview.com/chart/?symbol=NASDAQ%3AOMAB) |
 | SPG | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASPG) |
 | PRGO | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3APRGO) |
 | SHW | [Open chart](https://www.tradingview.com/chart/?symbol=NYSE%3ASHW) |
