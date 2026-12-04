@@ -2,9 +2,9 @@
 
 Exact rule: high candle High=1/Low=0.786; later low candle Low=1/High=0.786; +1.618 vs -1.618 gap <= 2.00%.
 
-- Symbols scanned: 2637
-- Qualified structures: 2370
-- State counts: {'WATCH_BELOW_0382': 1097, 'ACTIVE_ABOVE_0382': 403, 'TARGET_HIT': 352, 'FAILED_STOP': 280, 'LOST_RECLAIM': 144, 'NEW_RECLAIM': 94}
+- Symbols scanned: 2638
+- Qualified structures: 2369
+- State counts: {'WATCH_BELOW_0382': 1096, 'ACTIVE_ABOVE_0382': 403, 'TARGET_HIT': 351, 'FAILED_STOP': 280, 'LOST_RECLAIM': 144, 'NEW_RECLAIM': 95}
 
 ## Current candidates
 
