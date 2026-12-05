@@ -12,10 +12,10 @@ The same stock can appear in multiple scanner categories; that is intentional.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Entry Marker | 126 | 53 | 42.06% | 81 | 64.29% | 27 | 126 | 42.06% | 64.29% |
 | High Conviction Entry | 57 | 27 | 47.37% | 38 | 66.67% | 14 | 57 | 47.37% | 66.67% |
-| Double Reclaim READY NOW | 523 | 155 | 29.64% | 263 | 50.29% | 70 | 436 | 33.26% | 60.09% |
-| Reclaim Breakout | 900 | 280 | 31.11% | 446 | 49.56% | 118 | 790 | 34.05% | 56.2% |
-| Pre-Entry Watch | 1535 | 454 | 29.58% | 823 | 53.62% | 224 | 1395 | 32.19% | 58.85% |
-| Pre-Breakout Compression | 623 | 120 | 19.26% | 227 | 36.44% | 32 | 517 | 23.21% | 43.71% |
+| Double Reclaim READY NOW | 523 | 155 | 29.64% | 263 | 50.29% | 70 | 435 | 33.33% | 60.23% |
+| Reclaim Breakout | 900 | 280 | 31.11% | 446 | 49.56% | 118 | 789 | 34.09% | 56.27% |
+| Pre-Entry Watch | 1535 | 454 | 29.58% | 823 | 53.62% | 224 | 1394 | 32.21% | 58.9% |
+| Pre-Breakout Compression | 623 | 120 | 19.26% | 227 | 36.44% | 32 | 516 | 23.26% | 43.8% |
 
 ## Entry Marker
 
