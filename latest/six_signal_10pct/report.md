@@ -12,10 +12,10 @@ The same stock can appear in multiple scanner categories; that is intentional.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Entry Marker | 126 | 51 | 40.48% | 81 | 64.29% | 25 | 126 | 40.48% | 64.29% |
 | High Conviction Entry | 57 | 25 | 43.86% | 38 | 66.67% | 12 | 57 | 43.86% | 66.67% |
-| Double Reclaim READY NOW | 512 | 149 | 29.1% | 263 | 51.37% | 68 | 425 | 33.18% | 61.65% |
-| Reclaim Breakout | 888 | 268 | 30.18% | 446 | 50.23% | 114 | 779 | 32.99% | 57.0% |
-| Pre-Entry Watch | 1518 | 448 | 29.51% | 820 | 54.02% | 217 | 1390 | 31.87% | 58.85% |
-| Pre-Breakout Compression | 616 | 120 | 19.48% | 226 | 36.69% | 31 | 517 | 23.21% | 43.52% |
+| Double Reclaim READY NOW | 512 | 149 | 29.1% | 263 | 51.37% | 68 | 424 | 33.25% | 61.79% |
+| Reclaim Breakout | 888 | 268 | 30.18% | 446 | 50.23% | 114 | 778 | 33.03% | 57.07% |
+| Pre-Entry Watch | 1518 | 448 | 29.51% | 820 | 54.02% | 217 | 1389 | 31.89% | 58.89% |
+| Pre-Breakout Compression | 616 | 120 | 19.48% | 226 | 36.69% | 31 | 516 | 23.26% | 43.6% |
 
 ## Entry Marker
 
@@ -1257,7 +1257,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [ET](https://www.tradingview.com/chart/?symbol=ET) — US — signal 2026-08-20 @ 21.2000; max **-13.54%**; first -10% 2026-11-05; max favorable +1.18%; order DOWN_ONLY; sessions 73
 - [6690](https://www.tradingview.com/chart/?symbol=HKEX%3A6690) — HK — signal 2026-08-25 @ 21.2800; max **-13.53%**; first -10% 2026-10-22; max favorable +6.39%; order DOWN_ONLY; sessions 71
 - [ANF](https://www.tradingview.com/chart/?symbol=ANF) — US — signal 2026-11-03 @ 157.5800; max **-13.50%**; first -10% 2026-11-16; max favorable +22.78%; order DOWN_FIRST; sessions 21
-- [OFG](https://www.tradingview.com/chart/?symbol=OFG) — US — signal 2026-08-20 @ 51.7500; max **-13.47%**; first -10% 2026-12-02; max favorable +3.15%; order DOWN_ONLY; sessions 73
+- [OFG](https://www.tradingview.com/chart/?symbol=OFG) — US — signal 2026-08-20 @ 51.7500; max **-13.47%**; first -10% 2026-12-02; max favorable +3.15%; order DOWN_ONLY; sessions 74
 - [DVN](https://www.tradingview.com/chart/?symbol=DVN) — US — signal 2026-08-25 @ 46.9200; max **-13.47%**; first -10% 2026-11-06; max favorable +11.42%; order UP_FIRST; sessions 70
 - [1179](https://www.tradingview.com/chart/?symbol=HKEX%3A1179) — HK — signal 2026-09-01 @ 36.9400; max **-13.43%**; first -10% 2026-09-14; max favorable +17.16%; order DOWN_FIRST; sessions 66
 - [TRI.TO](https://www.tradingview.com/chart/?symbol=TSX%3ATRI) — Canada — signal 2026-11-05 @ 165.4000; max **-13.40%**; first -10% 2026-11-17; max favorable +-2.44%; order DOWN_ONLY; sessions 21
@@ -2391,7 +2391,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [OCSL](https://www.tradingview.com/chart/?symbol=OCSL) — US — signal 2026-08-20 @ 13.1100; max **-14.65%**; first -10% 2026-10-01; max favorable +-0.96%; order DOWN_ONLY; sessions 73
 - [TRIN](https://www.tradingview.com/chart/?symbol=TRIN) — US — signal 2026-08-20 @ 18.2700; max **-14.64%**; first -10% 2026-10-13; max favorable +0.44%; order DOWN_ONLY; sessions 73
 - [NTRS](https://www.tradingview.com/chart/?symbol=NTRS) — US — signal 2026-08-24 @ 186.6600; max **-14.60%**; first -10% 2026-10-01; max favorable +1.57%; order DOWN_ONLY; sessions 71
-- [OFG](https://www.tradingview.com/chart/?symbol=OFG) — US — signal 2026-08-28 @ 52.4300; max **-14.59%**; first -10% 2026-12-01; max favorable +1.81%; order DOWN_ONLY; sessions 67
+- [OFG](https://www.tradingview.com/chart/?symbol=OFG) — US — signal 2026-08-28 @ 52.4300; max **-14.59%**; first -10% 2026-12-01; max favorable +1.81%; order DOWN_ONLY; sessions 68
 - [CLH](https://www.tradingview.com/chart/?symbol=CLH) — US — signal 2026-08-20 @ 321.9500; max **-14.58%**; first -10% 2026-11-04; max favorable +1.71%; order DOWN_ONLY; sessions 73
 - [GNK](https://www.tradingview.com/chart/?symbol=GNK) — US — signal 2026-08-20 @ 26.0900; max **-14.53%**; first -10% 2026-10-19; max favorable +4.56%; order DOWN_ONLY; sessions 73
 - [BSAC](https://www.tradingview.com/chart/?symbol=BSAC) — US — signal 2026-08-20 @ 34.5700; max **-14.52%**; first -10% 2026-10-26; max favorable +5.29%; order DOWN_ONLY; sessions 73
