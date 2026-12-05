@@ -1,2 +1,2 @@
 symbol,market,status,delay,entry_price,stop,risk_pct,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score,target_1R,target_2R,both_highs
-0939.HK,HK,WATCH,0,,9.789999961853027,,False,2026-12-04,10.039999961853027,10.039999961853027,9.789999961853027,10.295889032980844,1.0,0.40000152587890625,1.21413223532577,True,False,False,6,,,
+0939.HK,HK,WATCH,0,,9.789999961853027,,False,2026-12-04,10.039999961853027,10.039999961853027,9.789999961853027,10.295889032980844,1.0,0.40000152587890625,1.2141171704136142,True,False,False,6,,,
