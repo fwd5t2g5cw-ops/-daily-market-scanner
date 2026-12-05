@@ -1,4 +1,2 @@
 symbol,status,grade,quality_score,market_cap_cad,market_cap_cad_bn,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_xiu_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-WN.TO,READY_NOW,A+,14,43563229462.0,43.56,117.03,114.6,114.91,114.436,0.412,18.27,2.23,7,-0.27,2,1,3,BOTH,True,True,True
-FSV.TO,READY_NOW,C,4,9646196096.0,9.65,229.9,223.61,226.365,223.237,1.382,17.43,1.0,6,-1.22,0,0,2,BOTH,True,True,True
-IFC.TO,READY_NOW,D,2,48515901700.0,48.52,276.4,270.46,273.871,275.897,0.74,6.43,9.02,21,-1.25,0,0,2,BOTH,True,True,True
+LNF.TO,READY_NOW,B,8,1866769617.0,1.87,27.31,27.04,27.3,27.134,0.61,13.11,6.63,19,-0.95,1,1,2,PRE_BREAKOUT,True,True,True
