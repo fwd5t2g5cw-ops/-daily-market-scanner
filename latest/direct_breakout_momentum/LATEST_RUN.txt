@@ -1,5 +1,5 @@
-run_id=47478492530
-run_number=94
+run_id=48017772075
+run_number=96
 mode=live
-commit=e8a39c208181d5fa77bf17711a921367433fefc6
-updated_utc=2026-12-05T04:30:49Z
+commit=029ed9792e7dfae99b7d57d1a0509b4fda2f8841
+updated_utc=2026-12-08T08:19:31Z
