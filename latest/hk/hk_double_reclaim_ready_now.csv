@@ -1,2 +1,1 @@
 symbol,status,grade,quality_score,market_cap_hkd,market_cap_hkd_bn,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_2800_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-1065.HK,READY_NOW,C,5,6014701056.0,6.01,3.875,3.805,3.87,3.822,1.233,15.98,15.76,5,-1.68,0,0,3,BOTH,True,True,True
