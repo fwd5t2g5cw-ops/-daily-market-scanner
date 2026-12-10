@@ -1,5 +1,6 @@
 symbol,status,grade,quality_score,market_cap_hkd,market_cap_hkd_bn,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_2800_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-1038.HK,READY_NOW,A+,14,185569345536.0,185.57,72.4,72.25,72.35,72.141,0.289,19.58,2.82,17,-0.14,2,1,3,BOTH,True,True,True
-1972.HK,READY_NOW,A+,13,149694611456.0,149.69,26.3,26.0,25.96,25.952,0.03,16.96,3.59,24,0.15,2,1,2,BOTH,True,True,True
-1910.HK,READY_NOW,B,6,21160167424.0,21.16,15.43,15.01,15.17,15.273,0.679,31.24,25.62,18,-1.05,0,0,2,FORMING_NOW,True,True,True
-1876.HK,READY_NOW,C,3,81826119680.0,81.83,6.4,6.245,6.39,6.266,1.941,19.34,18.07,22,-2.27,0,0,1,FORMING_NOW,True,True,True
+1038.HK,READY_NOW,A+,14,185569345536.0,185.57,72.4,72.25,72.35,72.165,0.255,19.42,2.82,18,-0.14,2,1,3,BOTH,True,True,True
+1972.HK,READY_NOW,A+,13,149694611456.0,149.69,26.3,26.0,25.96,25.985,0.097,18.01,3.59,25,0.15,2,1,2,BOTH,True,True,True
+1910.HK,READY_NOW,B,6,21160167424.0,21.16,15.43,15.01,15.17,15.288,0.778,33.66,25.62,19,-1.05,0,0,2,FORMING_NOW,True,True,True
+0012.HK,READY_NOW,C,5,140206555136.0,140.21,29.66,29.0,29.492,28.996,1.681,23.95,13.01,25,-1.67,0,0,3,BOTH,True,True,True
+1876.HK,READY_NOW,C,3,81826119680.0,81.83,6.4,6.245,6.39,6.279,1.741,21.72,18.07,23,-2.27,0,0,1,FORMING_NOW,True,True,True

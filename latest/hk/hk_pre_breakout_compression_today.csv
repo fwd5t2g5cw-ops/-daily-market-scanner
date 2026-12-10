@@ -1,7 +1,7 @@
 symbol,setup,grade,score,compression_setup,compression_grade,compression_score,current_price,breakout_level,distance_to_breakout_pct,ema20,ema50,sma200,pct_above_ema20,rs_pct,pct_below_52w_high,volume_contracting,range_contracting
-1179.HK,PRE_ENTRY,A,10,True,A,9,42.56,43.28,1.66,40.927,39.022,36.878,3.99,28.35,3.29,True,True
-2423.HK,PRE_ENTRY,A,9,True,A,8,49.86,50.6,1.46,48.292,47.127,44.092,3.25,17.19,4.98,False,True
-0006.HK,PRE_ENTRY,B,7,True,A,8,66.95,68.0,1.54,66.139,64.344,60.321,1.23,13.61,1.54,False,False
-3998.HK,PRE_ENTRY,B,7,True,B,7,4.635,4.69,1.17,4.488,4.413,4.23,3.28,10.56,3.61,False,False
-1113.HK,PRE_ENTRY,B,6,True,B,7,49.9,50.7,1.58,49.303,48.226,46.503,1.21,9.2,1.58,False,False
-1579.HK,PRE_ENTRY,A,8,True,B,7,17.58,17.93,1.95,16.921,16.156,14.777,3.89,28.54,1.95,False,False
+1179.HK,PRE_ENTRY,A,10,True,A,9,42.56,43.28,1.66,40.927,39.022,36.878,3.99,31.95,3.29,True,True
+2423.HK,PRE_ENTRY,A,9,True,A,8,49.86,50.6,1.46,48.292,47.127,44.092,3.25,20.79,4.98,False,True
+0006.HK,PRE_ENTRY,A,8,True,A,8,66.95,68.0,1.54,66.139,64.344,60.321,1.23,17.21,1.54,False,False
+1113.HK,PRE_ENTRY,B,7,True,A,8,49.9,50.7,1.58,49.303,48.226,46.503,1.21,12.8,1.58,False,False
+3998.HK,PRE_ENTRY,B,7,True,B,7,4.635,4.69,1.17,4.488,4.413,4.23,3.28,14.15,3.61,False,False
+1579.HK,PRE_ENTRY,A,8,True,B,7,17.58,17.93,1.95,16.921,16.156,14.777,3.89,32.14,1.95,False,False
