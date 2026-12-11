@@ -1,7 +1,7 @@
 category,category_label,signals_with_price_data,signals_with_future_sessions,up10_count,up10_rate_pct,down10_count,down10_rate_pct,both_count,up_only_count,down_only_count,up_first_count,down_first_count,both_same_day_count,eligible_10_sessions,eligible10_up_count,eligible10_up_rate_pct,eligible10_down_count,eligible10_down_rate_pct
 entry_marker,Entry Marker,126,126,53,42.06,85,67.46,29,24,56,14,15,0,126,53,42.06,85,67.46
 high_conviction,High Conviction Entry,57,57,27,47.37,41,71.93,16,11,25,9,7,0,57,27,47.37,41,71.93
-ready_now,Double Reclaim READY NOW,558,532,164,30.83,281,52.82,79,85,202,34,45,0,489,163,33.33,279,57.06
-reclaim_breakout,Reclaim Breakout,948,929,289,31.11,472,50.81,127,162,345,57,70,0,847,287,33.88,468,55.25
-pre_entry,Pre-Entry Watch,1576,1570,467,29.75,867,55.22,238,229,629,122,116,0,1448,464,32.04,860,59.39
-compression,Pre-Breakout Compression,661,649,124,19.11,239,36.83,36,88,203,13,23,0,563,124,22.02,237,42.1
+ready_now,Double Reclaim READY NOW,558,534,164,30.71,281,52.62,79,85,202,34,45,0,491,163,33.2,279,56.82
+reclaim_breakout,Reclaim Breakout,948,930,290,31.18,472,50.75,127,163,345,57,70,0,850,288,33.88,468,55.06
+pre_entry,Pre-Entry Watch,1576,1570,467,29.75,866,55.16,238,229,628,122,116,0,1448,464,32.04,859,59.32
+compression,Pre-Breakout Compression,661,653,124,18.99,239,36.6,36,88,203,13,23,0,566,124,21.91,237,41.87
