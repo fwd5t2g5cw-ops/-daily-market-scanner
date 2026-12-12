@@ -1,1 +1,2 @@
-
+symbol,market,status,delay,entry_price,stop,risk_pct,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score,target_1R,target_2R,both_highs
+ATS.TO,CANADA,CONFIRMED_ENTRY,3,25.190000534057617,24.040000915527344,0.04565302080781778,False,2026-12-08,24.520000457763672,24.6200008392334,24.040000915527344,26.290000915527344,0.8275855265105052,0.4310345394574579,0.8013220805106662,False,False,False,5,26.34000015258789,27.489999771118164,False
