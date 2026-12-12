@@ -1,5 +1,6 @@
 symbol,status,grade,quality_score,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_spy_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
 WTW,READY_NOW,A+,13,350.34,344.981,347.42,347.127,0.084,16.25,3.18,11,-0.7,1,1,3,BOTH,True,True,True
+MA,READY_NOW,A+,12,661.45,656.558,661.34,659.805,0.232,22.63,3.04,26,-0.72,1,1,2,BOTH,True,True,True
 V,READY_NOW,A+,12,429.19,425.8,425.991,426.412,0.099,21.55,2.79,26,-0.04,2,1,1,PRE_BREAKOUT,True,True,True
 VCEL,READY_NOW,A,9,61.55,59.11,59.75,59.558,0.322,62.04,3.57,12,-1.07,0,1,2,BOTH,True,True,True
 FLYW,READY_NOW,A,8,22.68,22.28,22.585,22.673,0.39,34.85,7.5,11,-1.35,0,1,1,PRE_BREAKOUT,True,True,True
