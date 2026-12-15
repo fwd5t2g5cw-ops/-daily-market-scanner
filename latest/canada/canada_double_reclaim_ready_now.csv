@@ -1,2 +1,2 @@
 symbol,status,grade,quality_score,market_cap_cad,market_cap_cad_bn,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_xiu_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-EIF.TO,READY_NOW,B,7,7209540359.0,7.21,127.76,125.64,125.351,125.81,0.366,12.81,5.83,21,0.23,2,1,0,NONE,True,True,True
+EIF.TO,READY_NOW,B,7,7106837157.0,7.11,125.94,125.64,125.351,125.637,0.228,11.23,7.17,21,0.23,2,1,0,NONE,True,True,True
