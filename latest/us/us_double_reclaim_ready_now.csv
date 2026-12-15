@@ -1,15 +1,2 @@
 symbol,status,grade,quality_score,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_spy_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-WTW,READY_NOW,A+,13,350.34,344.981,347.42,347.127,0.084,16.25,3.18,11,-0.7,1,1,3,BOTH,True,True,True
-MA,READY_NOW,A+,12,661.45,656.558,661.34,659.805,0.232,22.63,3.04,26,-0.72,1,1,2,BOTH,True,True,True
-V,READY_NOW,A+,12,429.19,425.8,425.991,426.412,0.099,21.55,2.79,26,-0.04,2,1,1,PRE_BREAKOUT,True,True,True
-VCEL,READY_NOW,A,9,61.55,59.11,59.75,59.558,0.322,62.04,3.57,12,-1.07,0,1,2,BOTH,True,True,True
-FLYW,READY_NOW,A,8,22.68,22.28,22.585,22.673,0.39,34.85,7.5,11,-1.35,0,1,1,PRE_BREAKOUT,True,True,True
-AERO,READY_NOW,A,8,17.73,16.68,16.73,16.747,0.1,27.28,23.08,23,-0.3,2,0,0,NONE,True,True,True
-PRMB,READY_NOW,A,7,23.275,22.79,23.213,23.142,0.305,19.27,10.28,23,-1.82,0,0,1,FORMING_NOW,True,True,True
-CHH,READY_NOW,B,7,125.18,122.07,123.01,122.209,0.651,35.93,1.78,16,-0.76,1,0,2,BOTH,True,True,True
-RLJ,READY_NOW,B,7,12.99,12.73,12.98,12.869,0.854,27.12,3.06,22,-1.93,0,1,2,BOTH,True,True,True
-TOP,READY_NOW,B,5,17.51,16.5,16.7,16.863,0.975,21.67,2.72,19,-1.2,0,1,0,NONE,True,True,True
-TREX,READY_NOW,C,4,53.36,51.995,52.38,52.926,1.042,29.38,11.38,26,-0.74,1,0,1,PRE_BREAKOUT,True,True,True
-DRH,READY_NOW,C,4,14.91,14.695,14.86,14.661,1.34,28.49,1.71,5,-1.11,0,0,2,BOTH,True,True,True
-SMPL,READY_NOW,C,2,12.855,12.43,12.72,12.546,1.366,37.85,41.57,26,-2.28,0,0,0,NONE,True,True,True
-ARMK,READY_NOW,D,2,58.64,57.39,58.365,57.97,0.677,7.93,6.0,8,-1.67,0,1,1,FORMING_NOW,True,True,True
+SAIC,READY_NOW,B,6,156.495,154.05,155.11,156.102,0.64,26.03,11.37,7,-0.68,1,0,1,PRE_BREAKOUT,True,True,True
