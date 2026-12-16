@@ -1121,6 +1121,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | Canada | **FFH.TO** | 2026-11-06 | 2026-12-08 | 2788.03 | 2810.49 (2026-12-11) | **0.81%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AFFH) |
 | HK | **9901.HK** | 2026-10-09 | 2026-10-20 | 47.8 | 48.18 (2026-10-20) | **0.79%** | 2026-10-22 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A9901) |
 | US | **YUM** | 2026-11-20 | 2026-12-10 | 168.68 | 169.99 (2026-12-15) | **0.78%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AYUM) |
+| Canada | **SGR-U.TO** | 2026-11-06 | 2026-12-03 | 12.75 | 12.85 (2026-12-16) | **0.78%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ASGR.U) |
 | US | **CATY** | 2026-09-03 | 2026-11-09 | 64.861 | 65.37 (2026-11-09) | **0.78%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACATY) |
 | US | **SAFT** | 2026-08-20 | 2026-10-02 | 103.75 | 104.55 (2026-11-25) | **0.77%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASAFT) |
 | US | **TXNM** | 2026-11-05 | 2026-12-02 | 59.01 | 59.46 (2026-12-10) | **0.76%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATXNM) |
@@ -1189,7 +1190,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **EWTX** | 2026-09-17 | 2026-12-03 | 48.4 | 48.63 (2026-12-03) | **0.48%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AEWTX) |
 | HK | **1088.HK** | 2026-08-26 | 2026-08-31 | 46.14 | 46.36 (2026-09-01) | **0.48%** | 2026-09-03 (BREAKOUT) | 2026-09-05 | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1088) |
 | HK | **0902.HK** | 2026-10-09 | 2026-11-12 | 6.26 | 6.29 (2026-11-12) | **0.48%** | 2026-11-17 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0902) |
-| Canada | **SGR-U.TO** | 2026-11-06 | 2026-12-03 | 12.75 | 12.81 (2026-12-11) | **0.47%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ASGR.U) |
 | Canada | **IS.TO** | 2026-11-16 | 2026-12-15 | 19.2 | 19.29 (2026-12-15) | **0.47%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AIS) |
 | US | **EBAY** | 2026-10-20 | 2026-11-04 | 124.59 | 125.18 (2026-11-04) | **0.47%** | 2026-11-17 (BREAKOUT+EMA20) | 2026-11-18 | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AEBAY) |
 | US | **PFGC** | 2026-11-13 | 2026-12-12 | 112.65 | 113.17 (2026-12-12) | **0.46%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3APFGC) |
