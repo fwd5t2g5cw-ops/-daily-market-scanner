@@ -1,3 +1,2 @@
 symbol,status,grade,quality_score,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_spy_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-AZTA,READY_NOW,B,5,46.92,45.605,46.41,46.652,0.521,48.97,8.82,22,-1.73,0,0,1,PRE_BREAKOUT,True,True,True
-AGL,READY_NOW,B,5,100.52,98.021,99.195,98.668,0.531,19.8,24.44,26,-1.18,0,0,1,FORMING_NOW,True,True,True
+FWONK,READY_NOW,A+,11,109.27,108.89,109.2,108.836,0.334,22.27,7.29,22,-0.28,2,1,0,NONE,True,True,True
