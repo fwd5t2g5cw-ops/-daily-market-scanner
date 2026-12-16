@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T17:02:43.077220+00:00",
+  "generated_utc": "2026-12-16T10:19:36.270256+00:00",
   "provider": "yahoo",
   "requested_symbols": 2791,
   "symbols_with_data": 2791,
@@ -8,8 +8,8 @@
   "compression_watch": 443,
   "actionable_prebreakout_watch": 86,
   "rejected_compression": 357,
-  "coiled": 93,
-  "confirmed_expansions": 416,
+  "coiled": 94,
+  "confirmed_expansions": 434,
   "tradingview_watchlist_symbols": 86,
   "tradingview_exchange_missing": 0
 }
