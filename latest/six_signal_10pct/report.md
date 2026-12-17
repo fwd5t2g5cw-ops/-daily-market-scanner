@@ -327,7 +327,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [INSW](https://www.tradingview.com/chart/?symbol=INSW) — US — signal 2026-09-22 @ 103.8700; max **+15.99%**; first +10% 2026-10-05; max adverse -16.28%; order UP_FIRST; sessions 59
 - [CEU.TO](https://www.tradingview.com/chart/?symbol=TSX%3ACEU) — Canada — signal 2026-09-01 @ 18.9800; max **+15.91%**; first +10% 2026-10-28; max adverse -7.43%; order UP_ONLY; sessions 74
 - [DHT](https://www.tradingview.com/chart/?symbol=DHT) — US — signal 2026-09-24 @ 21.6750; max **+15.81%**; first +10% 2026-10-12; max adverse -17.16%; order UP_FIRST; sessions 57
-- [2005](https://www.tradingview.com/chart/?symbol=HKEX%3A2005) — HK — signal 2026-08-25 @ 2.4650; max **+15.62%**; first +10% 2026-08-28; max adverse -6.29%; order UP_ONLY; sessions 79
+- [2005](https://www.tradingview.com/chart/?symbol=HKEX%3A2005) — HK — signal 2026-08-25 @ 2.4650; max **+15.62%**; first +10% 2026-08-28; max adverse -6.29%; order UP_ONLY; sessions 80
 - [SNOW](https://www.tradingview.com/chart/?symbol=SNOW) — US — signal 2026-08-23 @ 332.8000; max **+15.55%**; first +10% 2026-09-03; max adverse -24.56%; order UP_FIRST; sessions 80
 - [AIZ](https://www.tradingview.com/chart/?symbol=AIZ) — US — signal 2026-08-25 @ 285.1500; max **+15.38%**; first +10% 2026-11-05; max adverse -8.87%; order UP_ONLY; sessions 78
 - [CCL-B.TO](https://www.tradingview.com/chart/?symbol=TSX%3ACCL.B) — Canada — signal 2026-09-04 @ 95.0300; max **+15.37%**; first +10% 2026-11-11; max adverse -4.90%; order UP_ONLY; sessions 71
@@ -869,7 +869,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [JOYY](https://www.tradingview.com/chart/?symbol=JOYY) — US — signal 2026-08-20 @ 73.8400; max **+15.32%**; first +10% 2026-10-06; max adverse -3.30%; order UP_ONLY; sessions 81
 - [RYAN](https://www.tradingview.com/chart/?symbol=RYAN) — US — signal 2026-08-24 @ 44.3500; max **+15.20%**; first +10% 2026-11-09; max adverse -19.28%; order DOWN_FIRST; sessions 79
 - [AVTR](https://www.tradingview.com/chart/?symbol=AVTR) — US — signal 2026-09-14 @ 15.1500; max **+15.18%**; first +10% 2026-10-20; max adverse -14.46%; order UP_FIRST; sessions 65
-- [2005](https://www.tradingview.com/chart/?symbol=HKEX%3A2005) — HK — signal 2026-08-24 @ 2.4750; max **+15.15%**; first +10% 2026-09-03; max adverse -6.67%; order UP_ONLY; sessions 80
+- [2005](https://www.tradingview.com/chart/?symbol=HKEX%3A2005) — HK — signal 2026-08-24 @ 2.4750; max **+15.15%**; first +10% 2026-09-03; max adverse -6.67%; order UP_ONLY; sessions 81
 - [WF](https://www.tradingview.com/chart/?symbol=WF) — US — signal 2026-08-25 @ 71.0000; max **+15.13%**; first +10% 2026-09-11; max adverse -11.55%; order UP_FIRST; sessions 78
 - [DIS](https://www.tradingview.com/chart/?symbol=DIS) — US — signal 2026-11-06 @ 116.7250; max **+15.13%**; first +10% 2026-11-30; max adverse -0.51%; order UP_ONLY; sessions 26
 - [DXT.TO](https://www.tradingview.com/chart/?symbol=TSX%3ADXT) — Canada — signal 2026-10-23 @ 17.7200; max **+15.12%**; first +10% 2026-11-03; max adverse -1.30%; order UP_ONLY; sessions 38
@@ -1196,7 +1196,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [INTU](https://www.tradingview.com/chart/?symbol=INTU) — US — signal 2026-09-14 @ 339.1500; max **-23.01%**; first -10% 2026-09-18; max favorable +8.06%; order DOWN_ONLY; sessions 65
 - [DXCM](https://www.tradingview.com/chart/?symbol=DXCM) — US — signal 2026-08-28 @ 90.8200; max **-22.88%**; first -10% 2026-10-21; max favorable +1.67%; order DOWN_ONLY; sessions 75
 - [CHRD](https://www.tradingview.com/chart/?symbol=CHRD) — US — signal 2026-09-04 @ 146.3200; max **-22.85%**; first -10% 2026-09-29; max favorable +8.29%; order DOWN_ONLY; sessions 70
-- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-10-14 @ 3.1100; max **-22.83%**; first -10% 2026-10-22; max favorable +4.02%; order DOWN_ONLY; sessions 44
+- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-10-14 @ 3.1100; max **-22.83%**; first -10% 2026-10-22; max favorable +4.02%; order DOWN_ONLY; sessions 45
 - [NSP](https://www.tradingview.com/chart/?symbol=NSP) — US — signal 2026-08-25 @ 52.4000; max **-22.54%**; first -10% 2026-09-24; max favorable +4.04%; order DOWN_ONLY; sessions 78
 - [PBT](https://www.tradingview.com/chart/?symbol=PBT) — US — signal 2026-08-28 @ 33.8650; max **-22.37%**; first -10% 2026-11-02; max favorable +8.96%; order DOWN_ONLY; sessions 75
 - [HRMY](https://www.tradingview.com/chart/?symbol=HRMY) — US — signal 2026-09-14 @ 41.5600; max **-22.35%**; first -10% 2026-10-12; max favorable +4.11%; order DOWN_ONLY; sessions 65
@@ -1840,7 +1840,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [3988](https://www.tradingview.com/chart/?symbol=HKEX%3A3988) — HK — signal 2026-08-24 @ 5.5050; max **+14.34%**; first +10% 2026-10-12; max adverse -2.85%; order UP_ONLY; sessions 81
 - [PLUS](https://www.tradingview.com/chart/?symbol=PLUS) — US — signal 2026-10-05 @ 93.0200; max **+14.32%**; first +10% 2026-12-03; max adverse -14.81%; order DOWN_FIRST; sessions 50
 - [GEN](https://www.tradingview.com/chart/?symbol=GEN) — US — signal 2026-08-23 @ 28.9300; max **+14.31%**; first +10% 2026-12-04; max adverse -29.98%; order DOWN_FIRST; sessions 80
-- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-09-16 @ 2.8650; max **+14.31%**; first +10% 2026-09-30; max adverse -16.23%; order UP_FIRST; sessions 63
+- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-09-16 @ 2.8650; max **+14.31%**; first +10% 2026-09-30; max adverse -16.23%; order UP_FIRST; sessions 64
 - [TGT](https://www.tradingview.com/chart/?symbol=TGT) — US — signal 2026-08-20 @ 158.2500; max **+14.29%**; first +10% 2026-11-24; max adverse -8.81%; order UP_ONLY; sessions 81
 - [ULCC](https://www.tradingview.com/chart/?symbol=ULCC) — US — signal 2026-12-10 @ 8.4000; max **+14.24%**; first +10% 2026-12-11; max adverse 0.65%; order UP_ONLY; sessions 3
 - [VEEV](https://www.tradingview.com/chart/?symbol=VEEV) — US — signal 2026-10-01 @ 285.4500; max **+14.20%**; first +10% 2026-10-15; max adverse -15.10%; order UP_FIRST; sessions 52
@@ -2602,7 +2602,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [AMAL](https://www.tradingview.com/chart/?symbol=AMAL) — US — signal 2026-09-03 @ 49.0400; max **-16.29%**; first -10% 2026-12-09; max favorable +6.29%; order DOWN_ONLY; sessions 71
 - [CTOS](https://www.tradingview.com/chart/?symbol=CTOS) — US — signal 2026-12-04 @ 10.5000; max **-16.29%**; first -10% 2026-12-10; max favorable +-0.38%; order DOWN_ONLY; sessions 7
 - [IRDM](https://www.tradingview.com/chart/?symbol=IRDM) — US — signal 2026-09-25 @ 48.8900; max **-16.27%**; first -10% 2026-10-15; max favorable +1.18%; order DOWN_ONLY; sessions 56
-- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-09-16 @ 2.8650; max **-16.23%**; first -10% 2026-11-20; max favorable +14.31%; order UP_FIRST; sessions 63
+- [0081](https://www.tradingview.com/chart/?symbol=HKEX%3A81) — HK — signal 2026-09-16 @ 2.8650; max **-16.23%**; first -10% 2026-11-20; max favorable +14.31%; order UP_FIRST; sessions 64
 - [2388](https://www.tradingview.com/chart/?symbol=HKEX%3A2388) — HK — signal 2026-08-21 @ 50.1500; max **-16.21%**; first -10% 2026-11-23; max favorable +6.77%; order DOWN_ONLY; sessions 82
 - [NBN](https://www.tradingview.com/chart/?symbol=NBN) — US — signal 2026-09-15 @ 133.5900; max **-16.18%**; first -10% 2026-12-07; max favorable +2.56%; order DOWN_ONLY; sessions 64
 - [MCBS](https://www.tradingview.com/chart/?symbol=MCBS) — US — signal 2026-09-15 @ 35.6200; max **-16.17%**; first -10% 2026-12-11; max favorable +4.72%; order DOWN_ONLY; sessions 64
@@ -2694,6 +2694,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [BY](https://www.tradingview.com/chart/?symbol=BY) — US — signal 2026-09-03 @ 38.7200; max **-14.54%**; first -10% 2026-12-11; max favorable +2.66%; order DOWN_ONLY; sessions 71
 - [BSAC](https://www.tradingview.com/chart/?symbol=BSAC) — US — signal 2026-08-20 @ 34.5700; max **-14.52%**; first -10% 2026-10-26; max favorable +5.29%; order DOWN_ONLY; sessions 81
 - [CNQ](https://www.tradingview.com/chart/?symbol=CNQ) — US — signal 2026-08-26 @ 49.6400; max **-14.52%**; first -10% 2026-11-19; max favorable +12.24%; order UP_FIRST; sessions 77
+- [2273](https://www.tradingview.com/chart/?symbol=HKEX%3A2273) — HK — signal 2026-11-05 @ 28.5200; max **-14.52%**; first -10% 2026-11-26; max favorable +4.70%; order DOWN_ONLY; sessions 30
 - [DINO](https://www.tradingview.com/chart/?symbol=DINO) — US — signal 2026-08-20 @ 92.7200; max **-14.50%**; first -10% 2026-12-11; max favorable +38.81%; order UP_FIRST; sessions 81
 - [GPC](https://www.tradingview.com/chart/?symbol=GPC) — US — signal 2026-08-20 @ 132.9200; max **-14.50%**; first -10% 2026-10-21; max favorable +3.53%; order DOWN_ONLY; sessions 81
 - [VLN.TO](https://www.tradingview.com/chart/?symbol=TSX%3AVLN) — Canada — signal 2026-08-20 @ 18.4100; max **-14.50%**; first -10% 2026-10-08; max favorable +2.99%; order DOWN_ONLY; sessions 82
@@ -2708,7 +2709,6 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [MHK](https://www.tradingview.com/chart/?symbol=MHK) — US — signal 2026-08-20 @ 133.4700; max **-14.31%**; first -10% 2026-09-21; max favorable +18.99%; order DOWN_FIRST; sessions 81
 - [KYN](https://www.tradingview.com/chart/?symbol=KYN) — US — signal 2026-08-26 @ 14.8300; max **-14.30%**; first -10% 2026-09-29; max favorable +-0.67%; order DOWN_ONLY; sessions 78
 - [ESI.TO](https://www.tradingview.com/chart/?symbol=TSX%3AESI) — Canada — signal 2026-11-16 @ 4.4200; max **-14.25%**; first -10% 2026-11-20; max favorable +7.47%; order DOWN_ONLY; sessions 22
-- [2273](https://www.tradingview.com/chart/?symbol=HKEX%3A2273) — HK — signal 2026-11-05 @ 28.5200; max **-14.24%**; first -10% 2026-11-26; max favorable +4.70%; order DOWN_ONLY; sessions 30
 - [SN](https://www.tradingview.com/chart/?symbol=SN) — US — signal 2026-08-24 @ 182.9900; max **-14.20%**; first -10% 2026-09-10; max favorable +47.18%; order DOWN_FIRST; sessions 79
 - [FCNCA](https://www.tradingview.com/chart/?symbol=FCNCA) — US — signal 2026-08-28 @ 2194.0700; max **-14.18%**; first -10% 2026-12-10; max favorable +10.64%; order UP_FIRST; sessions 75
 - [AMGN](https://www.tradingview.com/chart/?symbol=AMGN) — US — signal 2026-08-20 @ 433.7300; max **-14.16%**; first -10% 2026-09-08; max favorable +12.63%; order DOWN_FIRST; sessions 81
