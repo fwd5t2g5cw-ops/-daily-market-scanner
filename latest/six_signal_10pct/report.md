@@ -14,8 +14,8 @@ The same stock can appear in multiple scanner categories; that is intentional.
 | High Conviction Entry | 57 | 27 | 47.37% | 42 | 73.68% | 17 | 57 | 47.37% | 73.68% |
 | Double Reclaim READY NOW | 571 | 163 | 28.55% | 314 | 54.99% | 84 | 507 | 31.95% | 59.96% |
 | Reclaim Breakout | 967 | 295 | 30.51% | 526 | 54.4% | 135 | 881 | 33.14% | 58.23% |
-| Pre-Entry Watch | 1592 | 471 | 29.59% | 947 | 59.48% | 244 | 1484 | 31.54% | 63.01% |
-| Pre-Breakout Compression | 671 | 122 | 18.18% | 281 | 41.88% | 35 | 592 | 20.61% | 46.62% |
+| Pre-Entry Watch | 1592 | 471 | 29.59% | 947 | 59.48% | 244 | 1483 | 31.56% | 63.05% |
+| Pre-Breakout Compression | 671 | 122 | 18.18% | 281 | 41.88% | 35 | 591 | 20.64% | 46.7% |
 
 ## Entry Marker
 
@@ -1715,6 +1715,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [UGP](https://www.tradingview.com/chart/?symbol=UGP) — US — signal 2026-08-20 @ 6.5500; max **+22.08%**; first +10% 2026-09-08; max adverse -24.95%; order UP_FIRST; sessions 82
 - [VIR](https://www.tradingview.com/chart/?symbol=VIR) — US — signal 2026-10-05 @ 11.7800; max **+22.07%**; first +10% 2026-11-09; max adverse -29.20%; order DOWN_FIRST; sessions 51
 - [SEPN](https://www.tradingview.com/chart/?symbol=SEPN) — US — signal 2026-11-03 @ 43.7000; max **+22.06%**; first +10% 2026-11-04; max adverse -12.52%; order UP_FIRST; sessions 30
+- [NWE](https://www.tradingview.com/chart/?symbol=NWE) — US — signal 2026-09-09 @ 70.5700; max **+22.04%**; first +10% 2026-11-13; max adverse 20.11%; order UP_ONLY; sessions 1
 - [RPRX](https://www.tradingview.com/chart/?symbol=RPRX) — US — signal 2026-08-20 @ 60.5800; max **+21.92%**; first +10% 2026-10-30; max adverse -9.31%; order UP_ONLY; sessions 82
 - [NEO](https://www.tradingview.com/chart/?symbol=NEO) — US — signal 2026-08-20 @ 16.5300; max **+21.90%**; first +10% 2026-08-27; max adverse -13.07%; order UP_FIRST; sessions 82
 - [TK](https://www.tradingview.com/chart/?symbol=TK) — US — signal 2026-08-28 @ 13.0500; max **+21.84%**; first +10% 2026-09-11; max adverse -8.05%; order UP_ONLY; sessions 76
@@ -1732,7 +1733,6 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [RAY.TO](https://www.tradingview.com/chart/?symbol=TSX%3ARAY) — Canada — signal 2026-09-02 @ 15.7500; max **+21.27%**; first +10% 2026-11-11; max adverse -4.42%; order UP_ONLY; sessions 73
 - [INSW](https://www.tradingview.com/chart/?symbol=INSW) — US — signal 2026-08-20 @ 99.3600; max **+21.25%**; first +10% 2026-09-30; max adverse -14.88%; order DOWN_FIRST; sessions 82
 - [TEAM](https://www.tradingview.com/chart/?symbol=TEAM) — US — signal 2026-09-15 @ 189.8100; max **+21.15%**; first +10% 2026-10-12; max adverse -36.46%; order DOWN_FIRST; sessions 65
-- [NWE](https://www.tradingview.com/chart/?symbol=NWE) — US — signal 2026-09-09 @ 70.5700; max **+21.08%**; first +10% 2026-11-13; max adverse 19.02%; order UP_ONLY; sessions 2
 - [MTL.TO](https://www.tradingview.com/chart/?symbol=TSX%3AMTL) — Canada — signal 2026-09-29 @ 27.2300; max **+21.04%**; first +10% 2026-10-22; max adverse -7.27%; order UP_ONLY; sessions 55
 - [MSI](https://www.tradingview.com/chart/?symbol=MSI) — US — signal 2026-08-20 @ 473.6300; max **+21.01%**; first +10% 2026-11-05; max adverse -7.10%; order UP_ONLY; sessions 82
 - [AVTR](https://www.tradingview.com/chart/?symbol=AVTR) — US — signal 2026-08-25 @ 14.4200; max **+21.01%**; first +10% 2026-09-17; max adverse -10.19%; order UP_FIRST; sessions 79
