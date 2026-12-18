@@ -1170,7 +1170,6 @@ HK,0303.HK,2026-11-06,53.3,2026-11-06,2026-11-10,53.6,2026-11-10,53.6,0.56,HKEX:
 HK,2313.HK,2026-12-08,43.18,2026-12-08,2026-12-18,43.42,2026-12-18,43.42,0.56,HKEX:2313,https://www.tradingview.com/chart/?symbol=HKEX%3A2313
 US,SLG,2026-08-20,59.5,2026-08-20,2026-08-25,59.83,2026-08-25,59.83,0.55,NYSE:SLG,https://www.tradingview.com/chart/?symbol=NYSE%3ASLG
 US,FOXA,2026-09-15,70.638,2026-09-15,2026-12-10,71.03,2026-12-10,71.03,0.55,NASDAQ:FOXA,https://www.tradingview.com/chart/?symbol=NASDAQ%3AFOXA
-US,LNTH,2026-11-17,101.87,2026-11-17,2026-11-20,102.1,2026-12-17,102.42,0.54,NASDAQ:LNTH,https://www.tradingview.com/chart/?symbol=NASDAQ%3ALNTH
 US,BTX,2026-08-20,9.35,2026-08-20,2026-10-07,9.4,2026-10-07,9.4,0.53,NYSE:BTX,https://www.tradingview.com/chart/?symbol=NYSE%3ABTX
 US,EPRT,2026-12-01,29.005,2026-12-01,2026-12-01,29.16,2026-12-01,29.16,0.53,NYSE:EPRT,https://www.tradingview.com/chart/?symbol=NYSE%3AEPRT
 US,ROKU,2026-08-20,159.69,2026-08-20,2026-08-25,159.74,2026-11-12,160.52,0.52,NASDAQ:ROKU,https://www.tradingview.com/chart/?symbol=NASDAQ%3AROKU
@@ -1193,6 +1192,7 @@ US,EBAY,2026-10-20,124.59,2026-10-20,2026-11-04,125.18,2026-11-04,125.18,0.47,NA
 Canada,IS.TO,2026-11-16,19.2,2026-11-16,2026-12-15,19.29,2026-12-15,19.29,0.47,TSX:IS,https://www.tradingview.com/chart/?symbol=TSX%3AIS
 US,ET,2026-08-20,21.64,2026-08-25,2026-09-09,21.68,2026-09-10,21.74,0.46,NYSE:ET,https://www.tradingview.com/chart/?symbol=NYSE%3AET
 US,PFGC,2026-11-13,112.65,2026-11-13,2026-12-12,113.17,2026-12-12,113.17,0.46,NYSE:PFGC,https://www.tradingview.com/chart/?symbol=NYSE%3APFGC
+US,LNTH,2026-11-17,101.87,2026-11-17,2026-11-20,102.1,2026-11-23,102.34,0.46,NASDAQ:LNTH,https://www.tradingview.com/chart/?symbol=NASDAQ%3ALNTH
 US,MFA-PB,2026-09-01,20.525,2026-09-01,2026-09-02,20.62,2026-09-02,20.62,0.46,NYSE:MFA-PB,https://www.tradingview.com/chart/?symbol=NYSE%3AMFA-PB
 HK,2328.HK,2026-09-01,17.449,2026-11-03,2026-11-10,17.53,2026-11-10,17.53,0.46,HKEX:2328,https://www.tradingview.com/chart/?symbol=HKEX%3A2328
 Canada,PRU.TO,2026-08-25,6.8,2026-09-08,2026-09-22,6.83,2026-09-22,6.83,0.44,TSX:PRU,https://www.tradingview.com/chart/?symbol=TSX%3APRU
@@ -1296,7 +1296,6 @@ Canada,CPX.TO,2026-12-08,82.94,2026-12-17,,,2026-12-08,82.83,-0.13,TSX:CPX,https
 US,NDSN,2026-08-23,336.7,2026-08-23,,,2026-12-04,336.23,-0.14,NASDAQ:NDSN,https://www.tradingview.com/chart/?symbol=NASDAQ%3ANDSN
 US,BJRI,2026-12-03,65.26,2026-12-03,,,2026-12-08,65.17,-0.14,NASDAQ:BJRI,https://www.tradingview.com/chart/?symbol=NASDAQ%3ABJRI
 US,XEL,2026-11-24,82.53,2026-11-24,,,2026-12-03,82.41,-0.15,NASDAQ:XEL,https://www.tradingview.com/chart/?symbol=NASDAQ%3AXEL
-US,BBIO,2026-12-08,92.25,2026-12-08,,,2026-12-17,92.11,-0.15,NASDAQ:BBIO,https://www.tradingview.com/chart/?symbol=NASDAQ%3ABBIO
 HK,2602.HK,2026-09-17,19.98,2026-10-09,,,2026-10-07,19.95,-0.15,HKEX:2602,https://www.tradingview.com/chart/?symbol=HKEX%3A2602
 US,OGS,2026-12-04,85.94,2026-12-04,,,2026-12-04,85.8,-0.16,NYSE:OGS,https://www.tradingview.com/chart/?symbol=NYSE%3AOGS
 US,NWS,2026-08-20,35.31,2026-08-20,,,2026-08-26,35.25,-0.17,NASDAQ:NWS,https://www.tradingview.com/chart/?symbol=NASDAQ%3ANWS
@@ -1349,7 +1348,6 @@ US,BVS,2026-08-23,14.92,2026-10-21,,,2026-10-29,14.87,-0.34,NASDAQ:BVS,https://w
 US,MIRM,2026-12-01,112.63,2026-12-16,,,2026-12-16,112.25,-0.34,NASDAQ:MIRM,https://www.tradingview.com/chart/?symbol=NASDAQ%3AMIRM
 Canada,RCI-B.TO,2026-12-11,52.45,2026-12-11,,,2026-12-16,52.27,-0.34,TSX:RCI.B,https://www.tradingview.com/chart/?symbol=TSX%3ARCI.B
 US,EMBJ,2026-08-23,79.76,2026-08-23,,,2026-11-12,79.48,-0.35,NYSE:EMBJ,https://www.tradingview.com/chart/?symbol=NYSE%3AEMBJ
-US,ADT,2026-11-03,9.995,2026-11-18,,,2026-12-17,9.96,-0.35,NYSE:ADT,https://www.tradingview.com/chart/?symbol=NYSE%3AADT
 HK,3908.HK,2026-08-28,22.96,2026-08-28,,,2026-08-31,22.88,-0.35,HKEX:3908,https://www.tradingview.com/chart/?symbol=HKEX%3A3908
 Canada,IMO.TO,2026-08-25,191.22,2026-09-01,,,2026-10-21,190.53,-0.36,TSX:IMO,https://www.tradingview.com/chart/?symbol=TSX%3AIMO
 Canada,PSK.TO,2026-08-25,37.295,2026-09-15,,,2026-09-01,37.16,-0.36,TSX:PSK,https://www.tradingview.com/chart/?symbol=TSX%3APSK
@@ -1378,6 +1376,7 @@ US,EPR,2026-08-20,61.5,2026-11-09,,,2026-08-20,61.23,-0.44,NYSE:EPR,https://www.
 Canada,BBUC.TO,2026-12-09,42.378,2026-12-09,,,2026-12-10,42.19,-0.44,TSX:BBUC,https://www.tradingview.com/chart/?symbol=TSX%3ABBUC
 US,FIVE,2026-08-20,263.88,2026-09-04,,,2026-08-24,262.69,-0.45,NASDAQ:FIVE,https://www.tradingview.com/chart/?symbol=NASDAQ%3AFIVE
 US,ABEV,2026-10-14,3.35,2026-10-22,,,2026-10-22,3.335,-0.45,NYSE:ABEV,https://www.tradingview.com/chart/?symbol=NYSE%3AABEV
+US,ADT,2026-11-03,9.995,2026-11-18,,,2026-11-27,9.95,-0.45,NYSE:ADT,https://www.tradingview.com/chart/?symbol=NYSE%3AADT
 US,PCG,2026-08-20,18.44,2026-08-20,,,2026-08-25,18.355,-0.46,NYSE:PCG,https://www.tradingview.com/chart/?symbol=NYSE%3APCG
 US,OSW,2026-11-18,32.983,2026-11-18,,,2026-12-10,32.83,-0.46,NASDAQ:OSW,https://www.tradingview.com/chart/?symbol=NASDAQ%3AOSW
 US,CNA,2026-11-20,49.228,2026-11-20,,,2026-11-25,49.0,-0.46,NYSE:CNA,https://www.tradingview.com/chart/?symbol=NYSE%3ACNA
@@ -1463,7 +1462,6 @@ US,TRU,2026-08-20,86.361,2026-08-20,,,2026-08-28,85.675,-0.79,NYSE:TRU,https://w
 US,KMB,2026-11-05,112.82,2026-11-05,,,2026-11-09,111.93,-0.79,NASDAQ:KMB,https://www.tradingview.com/chart/?symbol=NASDAQ%3AKMB
 US,LXP,2026-08-20,61.61,2026-08-20,,,2026-08-24,61.12,-0.8,NYSE:LXP,https://www.tradingview.com/chart/?symbol=NYSE%3ALXP
 US,BMY,2026-08-20,68.64,2026-08-20,,,2026-09-03,68.09,-0.8,NYSE:BMY,https://www.tradingview.com/chart/?symbol=NYSE%3ABMY
-US,CZR,2026-12-11,29.77,2026-12-11,,,2026-12-17,29.53,-0.81,NASDAQ:CZR,https://www.tradingview.com/chart/?symbol=NASDAQ%3ACZR
 US,MFC,2026-08-20,44.954,2026-08-26,,,2026-09-03,44.585,-0.82,NYSE:MFC,https://www.tradingview.com/chart/?symbol=NYSE%3AMFC
 US,GO,2026-09-03,13.985,2026-11-04,,,2026-11-09,13.87,-0.82,NASDAQ:GO,https://www.tradingview.com/chart/?symbol=NASDAQ%3AGO
 US,DCI,2026-08-20,96.029,2026-08-20,,,2026-08-26,95.23,-0.83,NYSE:DCI,https://www.tradingview.com/chart/?symbol=NYSE%3ADCI
@@ -1518,6 +1516,7 @@ HK,6186.HK,2026-08-21,3.3,2026-08-21,,,2026-08-26,3.265,-1.06,HKEX:6186,https://
 US,MSGS,2026-10-30,316.31,2026-10-30,,,2026-10-30,312.9,-1.08,NYSE:MSGS,https://www.tradingview.com/chart/?symbol=NYSE%3AMSGS
 HK,2688.HK,2026-10-16,50.7,2026-10-16,,,2026-10-16,50.15,-1.08,HKEX:2688,https://www.tradingview.com/chart/?symbol=HKEX%3A2688
 US,RYAN,2026-08-20,50.69,2026-12-03,,,2026-11-25,50.14,-1.09,NYSE:RYAN,https://www.tradingview.com/chart/?symbol=NYSE%3ARYAN
+US,BBIO,2026-12-08,92.25,2026-12-08,,,2026-12-16,91.24,-1.09,NASDAQ:BBIO,https://www.tradingview.com/chart/?symbol=NASDAQ%3ABBIO
 US,NJR,2026-11-06,57.5,2026-12-08,,,2026-11-24,56.875,-1.09,NYSE:NJR,https://www.tradingview.com/chart/?symbol=NYSE%3ANJR
 HK,3369.HK,2026-09-03,2.75,2026-11-11,,,2026-11-28,2.72,-1.09,HKEX:3369,https://www.tradingview.com/chart/?symbol=HKEX%3A3369
 US,GPN,2026-08-20,95.58,2026-08-20,,,2026-12-04,94.53,-1.1,NYSE:GPN,https://www.tradingview.com/chart/?symbol=NYSE%3AGPN
@@ -1537,6 +1536,7 @@ HK,80737.HK,2026-11-10,1.75,2026-11-10,,,2026-11-10,1.73,-1.14,HKEX:80737,https:
 US,XPEL,2026-08-20,52.05,2026-08-20,,,2026-09-04,51.45,-1.15,NASDAQ:XPEL,https://www.tradingview.com/chart/?symbol=NASDAQ%3AXPEL
 US,MAIN,2026-08-20,59.61,2026-08-20,,,2026-08-31,58.91,-1.17,NYSE:MAIN,https://www.tradingview.com/chart/?symbol=NYSE%3AMAIN
 US,NSC,2026-08-20,357.186,2026-08-20,,,2026-08-24,352.995,-1.17,NYSE:NSC,https://www.tradingview.com/chart/?symbol=NYSE%3ANSC
+US,CZR,2026-12-11,29.77,2026-12-11,,,2026-12-11,29.42,-1.18,NASDAQ:CZR,https://www.tradingview.com/chart/?symbol=NASDAQ%3ACZR
 HK,1606.HK,2026-09-16,1.695,2026-11-06,,,2026-11-10,1.675,-1.18,HKEX:1606,https://www.tradingview.com/chart/?symbol=HKEX%3A1606
 US,XYZ,2026-08-25,86.75,2026-08-25,,,2026-11-11,85.72,-1.19,NYSE:XYZ,https://www.tradingview.com/chart/?symbol=NYSE%3AXYZ
 Canada,NXR-UN.TO,2026-11-17,8.4,2026-11-17,,,2026-11-26,8.3,-1.19,TSX:NXR.UN,https://www.tradingview.com/chart/?symbol=TSX%3ANXR.UN
@@ -1634,7 +1634,6 @@ Canada,CSW-B.TO,2026-11-18,16.03,2026-11-18,,,2026-12-08,15.75,-1.75,TSX:CSW.B,h
 Canada,PEY.TO,2026-12-11,25.944,2026-12-11,,,2026-12-11,25.49,-1.75,TSX:PEY,https://www.tradingview.com/chart/?symbol=TSX%3APEY
 US,MANU,2026-08-20,24.45,2026-08-20,,,2026-08-20,24.02,-1.76,NYSE:MANU,https://www.tradingview.com/chart/?symbol=NYSE%3AMANU
 US,RCL,2026-12-02,342.32,2026-12-02,,,2026-12-10,336.31,-1.76,NYSE:RCL,https://www.tradingview.com/chart/?symbol=NYSE%3ARCL
-US,LBRX,2026-12-15,45.78,2026-12-15,,,2026-12-17,44.97,-1.77,NASDAQ:LBRX,https://www.tradingview.com/chart/?symbol=NASDAQ%3ALBRX
 Canada,MRE.TO,2026-11-26,11.31,2026-11-26,,,2026-12-02,11.11,-1.77,TSX:MRE,https://www.tradingview.com/chart/?symbol=TSX%3AMRE
 Canada,VZLA.TO,2026-09-24,5.65,2026-09-24,,,2026-09-24,5.55,-1.77,TSX:VZLA,https://www.tradingview.com/chart/?symbol=TSX%3AVZLA
 US,IDA,2026-11-13,149.15,2026-11-13,,,2026-11-13,146.5,-1.78,NYSE:IDA,https://www.tradingview.com/chart/?symbol=NYSE%3AIDA
@@ -1805,7 +1804,6 @@ US,PTEN,2026-09-09,13.31,2026-09-09,,,2026-09-09,12.93,-2.85,NASDAQ:PTEN,https:/
 US,CFFN,2026-08-20,9.172,2026-09-03,,,2026-09-14,8.91,-2.86,NASDAQ:CFFN,https://www.tradingview.com/chart/?symbol=NASDAQ%3ACFFN
 US,CRC,2026-09-16,56.07,2026-09-16,,,2026-09-16,54.465,-2.86,NYSE:CRC,https://www.tradingview.com/chart/?symbol=NYSE%3ACRC
 US,SSRM,2026-09-02,39.43,2026-09-02,,,2026-09-22,38.3,-2.87,NASDAQ:SSRM,https://www.tradingview.com/chart/?symbol=NASDAQ%3ASSRM
-US,CURB,2026-11-25,30.68,2026-11-25,,,2026-12-17,29.8,-2.87,NYSE:CURB,https://www.tradingview.com/chart/?symbol=NYSE%3ACURB
 US,EL,2026-12-04,118.58,2026-12-04,,,2026-12-08,115.18,-2.87,NYSE:EL,https://www.tradingview.com/chart/?symbol=NYSE%3AEL
 HK,3668.HK,2026-09-16,35.209,2026-09-16,,,2026-09-16,34.2,-2.87,HKEX:3668,https://www.tradingview.com/chart/?symbol=HKEX%3A3668
 US,ANRO,2026-09-03,37.48,2026-09-03,,,2026-09-03,36.4,-2.88,NYSE:ANRO,https://www.tradingview.com/chart/?symbol=NYSE%3AANRO
@@ -1852,7 +1850,6 @@ US,ZM,2026-08-20,110.89,2026-08-20,,,2026-08-23,107.43,-3.12,NASDAQ:ZM,https://w
 US,MDT,2026-09-03,106.2,2026-11-06,,,2026-11-16,102.89,-3.12,NYSE:MDT,https://www.tradingview.com/chart/?symbol=NYSE%3AMDT
 US,ARMK,2026-08-23,62.526,2026-08-23,,,2026-12-08,60.56,-3.14,NYSE:ARMK,https://www.tradingview.com/chart/?symbol=NYSE%3AARMK
 US,HOPE,2026-09-02,14.59,2026-09-02,,,2026-09-04,14.13,-3.15,NASDAQ:HOPE,https://www.tradingview.com/chart/?symbol=NASDAQ%3AHOPE
-US,AMT,2026-10-19,202.5,2026-11-04,,,2026-12-17,196.13,-3.15,NYSE:AMT,https://www.tradingview.com/chart/?symbol=NYSE%3AAMT
 US,HP,2026-08-31,45.0,2026-08-31,,,2026-08-31,43.58,-3.16,NYSE:HP,https://www.tradingview.com/chart/?symbol=NYSE%3AHP
 Canada,ERO.TO,2026-10-02,56.62,2026-10-02,,,2026-10-05,54.83,-3.16,TSX:ERO,https://www.tradingview.com/chart/?symbol=TSX%3AERO
 US,UGI,2026-08-25,40.0,2026-08-25,,,2026-11-02,38.73,-3.18,NYSE:UGI,https://www.tradingview.com/chart/?symbol=NYSE%3AUGI
@@ -1880,6 +1877,7 @@ US,BAC,2026-09-02,65.23,2026-09-02,,,2026-09-03,63.04,-3.36,NYSE:BAC,https://www
 US,NTRS,2026-08-20,195.78,2026-08-24,,,2026-09-11,189.19,-3.37,NASDAQ:NTRS,https://www.tradingview.com/chart/?symbol=NASDAQ%3ANTRS
 US,UNH,2026-11-04,426.55,2026-11-13,,,2026-11-16,412.09,-3.39,NYSE:UNH,https://www.tradingview.com/chart/?symbol=NYSE%3AUNH
 US,SRRK,2026-08-23,58.49,2026-08-23,,,2026-08-23,56.5,-3.4,NASDAQ:SRRK,https://www.tradingview.com/chart/?symbol=NASDAQ%3ASRRK
+US,AMT,2026-10-19,202.5,2026-11-04,,,2026-12-16,195.61,-3.4,NYSE:AMT,https://www.tradingview.com/chart/?symbol=NYSE%3AAMT
 US,OZK,2026-11-05,52.89,2026-11-05,,,2026-11-05,51.09,-3.4,NASDAQ:OZK,https://www.tradingview.com/chart/?symbol=NASDAQ%3AOZK
 US,BMI,2026-10-27,170.847,2026-12-01,,,2026-12-01,165.03,-3.4,NYSE:BMI,https://www.tradingview.com/chart/?symbol=NYSE%3ABMI
 US,GL,2026-08-20,181.987,2026-08-20,,,2026-08-28,175.77,-3.42,NYSE:GL,https://www.tradingview.com/chart/?symbol=NYSE%3AGL
@@ -1911,6 +1909,7 @@ US,QRVO,2026-09-24,121.09,2026-09-24,,,2026-09-29,116.75,-3.58,NASDAQ:QRVO,https
 US,NEM,2026-09-03,135.29,2026-09-03,,,2026-09-03,130.43,-3.59,NYSE:NEM,https://www.tradingview.com/chart/?symbol=NYSE%3ANEM
 US,CFR,2026-09-03,169.712,2026-09-03,,,2026-09-08,163.61,-3.6,NYSE:CFR,https://www.tradingview.com/chart/?symbol=NYSE%3ACFR
 US,AYA,2026-09-04,30.24,2026-09-04,,,2026-09-08,29.15,-3.6,NASDAQ:AYA,https://www.tradingview.com/chart/?symbol=NASDAQ%3AAYA
+US,LBRX,2026-12-15,45.78,2026-12-15,,,2026-12-16,44.13,-3.6,NASDAQ:LBRX,https://www.tradingview.com/chart/?symbol=NASDAQ%3ALBRX
 US,WOR,2026-10-06,67.54,2026-10-16,,,2026-10-21,65.1,-3.61,NYSE:WOR,https://www.tradingview.com/chart/?symbol=NYSE%3AWOR
 US,BANR,2026-08-20,74.84,2026-08-20,,,2026-09-15,72.13,-3.62,NASDAQ:BANR,https://www.tradingview.com/chart/?symbol=NASDAQ%3ABANR
 US,ROCK,2026-08-20,48.27,2026-08-20,,,2026-08-23,46.52,-3.63,NASDAQ:ROCK,https://www.tradingview.com/chart/?symbol=NASDAQ%3AROCK
@@ -1999,6 +1998,7 @@ Canada,CGY.TO,2026-11-16,89.87,2026-11-16,,,2026-11-16,86.08,-4.22,TSX:CGY,https
 HK,2518.HK,2026-08-21,46.0,2026-12-17,,,2026-12-17,44.06,-4.22,HKEX:2518,https://www.tradingview.com/chart/?symbol=HKEX%3A2518
 US,VLY,2026-08-20,14.9,2026-11-25,,,2026-11-27,14.27,-4.23,NASDAQ:VLY,https://www.tradingview.com/chart/?symbol=NASDAQ%3AVLY
 US,SRCE,2026-08-20,91.24,2026-09-04,,,2026-09-14,87.37,-4.24,NASDAQ:SRCE,https://www.tradingview.com/chart/?symbol=NASDAQ%3ASRCE
+US,CURB,2026-11-25,30.68,2026-11-25,,,2026-12-16,29.38,-4.24,NYSE:CURB,https://www.tradingview.com/chart/?symbol=NYSE%3ACURB
 US,AYI,2026-12-10,342.81,2026-12-10,,,2026-12-10,328.26,-4.24,NYSE:AYI,https://www.tradingview.com/chart/?symbol=NYSE%3AAYI
 US,ARIS,2026-09-03,21.465,2026-09-03,,,2026-09-03,20.55,-4.26,NYSE:ARIS,https://www.tradingview.com/chart/?symbol=NYSE%3AARIS
 US,TGB,2026-08-20,9.08,2026-08-20,,,2026-08-20,8.69,-4.3,AMEX:TGB,https://www.tradingview.com/chart/?symbol=AMEX%3ATGB
