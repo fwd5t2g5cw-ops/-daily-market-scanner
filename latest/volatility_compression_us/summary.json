@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-18T02:42:26.851636+00:00",
+  "generated_utc": "2026-12-19T02:37:11.607599+00:00",
   "provider": "yahoo",
   "requested_symbols": 2791,
   "symbols_with_data": 2791,
   "coverage": 1.0,
-  "ranked": 2701,
-  "compression_watch": 355,
-  "actionable_prebreakout_watch": 53,
-  "rejected_compression": 302,
-  "coiled": 82,
-  "confirmed_expansions": 133,
-  "tradingview_watchlist_symbols": 53,
+  "ranked": 2702,
+  "compression_watch": 437,
+  "actionable_prebreakout_watch": 69,
+  "rejected_compression": 368,
+  "coiled": 96,
+  "confirmed_expansions": 135,
+  "tradingview_watchlist_symbols": 69,
   "tradingview_exchange_missing": 0
 }
