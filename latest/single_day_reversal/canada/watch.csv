@@ -1,5 +1,1 @@
-symbol,market,status,delay,entry_price,stop,risk_pct,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score,target_1R,target_2R,both_highs
-CG.TO,CANADA,WATCH,0,,26.15999984741211,,False,2026-12-18,27.040000915527344,27.260000228881836,26.15999984741211,28.969999313354492,0.8000006935810805,0.74545574345823,1.804713352866868,True,False,False,6,,,
-L.TO,CANADA,WATCH,0,,68.11000061035156,,False,2026-12-18,68.97000122070312,69.19999694824219,68.11000061035156,71.55345031938148,0.7889940364532295,0.44037153176358595,2.422466301425236,True,False,False,6,,,
-OR.TO,CANADA,WATCH,0,,48.029998779296875,,False,2026-12-18,49.68000030517578,50.130001068115234,48.029998779296875,51.84000015258789,0.7857141559628195,0.4857139743107667,1.673393527785639,True,False,False,6,,,
-TFPM.TO,CANADA,WATCH,0,,41.959999084472656,,False,2026-12-18,43.47999954223633,43.869998931884766,41.959999084472656,45.61000061035156,0.7958118215680204,0.5497378643685278,1.3254694598936911,True,False,False,6,,,
+symbol,market,status,delay,entry_price,stop,risk_pct,target_1R,target_2R,both_highs,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score
