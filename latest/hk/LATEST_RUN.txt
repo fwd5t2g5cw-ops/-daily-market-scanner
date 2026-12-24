@@ -1,6 +1,6 @@
 market=hk
 workflow=.github/workflows/hk-double-reclaim.yml
-run_id=51358157537
-run_number=293
-source_commit=f140eed97c9fc449a04c5a60ff8b5b8bce38771e
-updated_utc=2026-12-23T14:39:17Z
+run_id=51496141304
+run_number=295
+source_commit=11baf2dd987d6f64f559c14ba0069962650014ac
+updated_utc=2026-12-24T03:00:04Z
