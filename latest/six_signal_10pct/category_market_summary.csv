@@ -3,15 +3,15 @@ entry_marker,Entry Marker,US,111,49,81,28
 entry_marker,Entry Marker,Canada,6,0,2,0
 entry_marker,Entry Marker,HK,9,5,6,3
 high_conviction,High Conviction Entry,US,57,27,43,18
-ready_now,Double Reclaim READY NOW,US,468,129,264,69
+ready_now,Double Reclaim READY NOW,US,468,130,264,70
 ready_now,Double Reclaim READY NOW,Canada,68,22,29,11
-ready_now,Double Reclaim READY NOW,HK,74,21,33,9
-reclaim_breakout,Reclaim Breakout,US,767,241,432,110
+ready_now,Double Reclaim READY NOW,HK,74,20,33,9
+reclaim_breakout,Reclaim Breakout,US,767,242,432,111
 reclaim_breakout,Reclaim Breakout,Canada,108,29,51,12
 reclaim_breakout,Reclaim Breakout,HK,125,37,61,19
-pre_entry,Pre-Entry Watch,US,1207,356,751,184
-pre_entry,Pre-Entry Watch,Canada,291,89,142,49
+pre_entry,Pre-Entry Watch,US,1207,357,751,185
+pre_entry,Pre-Entry Watch,Canada,291,89,143,49
 pre_entry,Pre-Entry Watch,HK,134,39,66,19
-compression,Pre-Breakout Compression,US,501,90,242,25
-compression,Pre-Breakout Compression,Canada,128,24,32,9
+compression,Pre-Breakout Compression,US,501,91,242,25
+compression,Pre-Breakout Compression,Canada,129,25,32,9
 compression,Pre-Breakout Compression,HK,71,11,13,1
