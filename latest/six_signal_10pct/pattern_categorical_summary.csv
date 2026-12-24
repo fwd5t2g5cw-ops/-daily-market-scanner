@@ -106,24 +106,24 @@ ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_status,BOTH,49,
 ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_status,PRE_BREAKOUT,33,26.83
 ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_status,FORMING_NOW,21,17.07
 ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_status,NONE,20,16.26
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,D,108,37.89
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,B,71,24.91
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,C,66,23.16
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,A,28,9.82
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,A+,12,4.21
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,BOTH,123,43.16
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,PRE_BREAKOUT,68,23.86
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,FORMING_NOW,51,17.89
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,NONE,43,15.09
-ready_now,Double Reclaim READY NOW,NONE,grade,D,67,33.5
-ready_now,Double Reclaim READY NOW,NONE,grade,B,50,25.0
-ready_now,Double Reclaim READY NOW,NONE,grade,C,48,24.0
-ready_now,Double Reclaim READY NOW,NONE,grade,A+,18,9.0
-ready_now,Double Reclaim READY NOW,NONE,grade,A,17,8.5
-ready_now,Double Reclaim READY NOW,NONE,congestion_status,BOTH,123,61.5
-ready_now,Double Reclaim READY NOW,NONE,congestion_status,PRE_BREAKOUT,32,16.0
-ready_now,Double Reclaim READY NOW,NONE,congestion_status,FORMING_NOW,27,13.5
-ready_now,Double Reclaim READY NOW,NONE,congestion_status,NONE,18,9.0
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,D,108,37.76
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,B,72,25.17
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,C,66,23.08
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,A,28,9.79
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,grade,A+,12,4.2
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,BOTH,123,43.01
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,PRE_BREAKOUT,68,23.78
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,FORMING_NOW,52,18.18
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_status,NONE,43,15.03
+ready_now,Double Reclaim READY NOW,NONE,grade,D,67,33.33
+ready_now,Double Reclaim READY NOW,NONE,grade,B,50,24.88
+ready_now,Double Reclaim READY NOW,NONE,grade,C,49,24.38
+ready_now,Double Reclaim READY NOW,NONE,grade,A+,18,8.96
+ready_now,Double Reclaim READY NOW,NONE,grade,A,17,8.46
+ready_now,Double Reclaim READY NOW,NONE,congestion_status,BOTH,123,61.19
+ready_now,Double Reclaim READY NOW,NONE,congestion_status,PRE_BREAKOUT,34,16.92
+ready_now,Double Reclaim READY NOW,NONE,congestion_status,FORMING_NOW,26,12.94
+ready_now,Double Reclaim READY NOW,NONE,congestion_status,NONE,18,8.96
 reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,grade,D,133,57.08
 reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,grade,C,62,26.61
 reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,grade,B,19,8.15
@@ -172,40 +172,40 @@ reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_status,BOTH,186,
 reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_status,PRE_BREAKOUT,129,27.04
 reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_status,FORMING_NOW,97,20.34
 reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_status,NONE,65,13.63
-reclaim_breakout,Reclaim Breakout,NONE,grade,D,195,68.42
-reclaim_breakout,Reclaim Breakout,NONE,grade,C,55,19.3
-reclaim_breakout,Reclaim Breakout,NONE,grade,B,23,8.07
-reclaim_breakout,Reclaim Breakout,NONE,grade,A,7,2.46
-reclaim_breakout,Reclaim Breakout,NONE,grade,A+,5,1.75
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BULL_CANDLE,103,36.14
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BEAR_CANDLE,39,13.68
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,STRONG_BULL_CANDLE,32,11.23
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BULLISH_ENGULFING,26,9.12
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,UNKNOWN,25,8.77
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,DOJI,17,5.96
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BEARISH_ENGULFING,11,3.86
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,HAMMER,8,2.81
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,SHOOTING_STAR_BULL_BODY,8,2.81
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,STRONG_BEAR_CANDLE,7,2.46
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,SHOOTING_STAR,5,1.75
-reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,HAMMER_BEAR_BODY,4,1.4
-reclaim_breakout,Reclaim Breakout,NONE,candle_side,BULL,181,63.51
-reclaim_breakout,Reclaim Breakout,NONE,candle_side,BEAR,62,21.75
-reclaim_breakout,Reclaim Breakout,NONE,candle_side,NEUTRAL,42,14.74
-reclaim_breakout,Reclaim Breakout,NONE,congestion_status,BOTH,134,47.02
-reclaim_breakout,Reclaim Breakout,NONE,congestion_status,PRE_BREAKOUT,86,30.18
-reclaim_breakout,Reclaim Breakout,NONE,congestion_status,FORMING_NOW,38,13.33
-reclaim_breakout,Reclaim Breakout,NONE,congestion_status,NONE,27,9.47
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,B,169,47.08
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,C,123,34.26
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,A,67,18.66
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,C,181,50.42
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,B,137,38.16
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,A,41,11.42
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,volume_contracting,False,237,66.02
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,volume_contracting,True,122,33.98
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,range_contracting,True,227,63.23
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,range_contracting,False,132,36.77
+reclaim_breakout,Reclaim Breakout,NONE,grade,D,197,67.93
+reclaim_breakout,Reclaim Breakout,NONE,grade,C,57,19.66
+reclaim_breakout,Reclaim Breakout,NONE,grade,B,23,7.93
+reclaim_breakout,Reclaim Breakout,NONE,grade,A,8,2.76
+reclaim_breakout,Reclaim Breakout,NONE,grade,A+,5,1.72
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BULL_CANDLE,104,35.86
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BEAR_CANDLE,41,14.14
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,STRONG_BULL_CANDLE,33,11.38
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BULLISH_ENGULFING,26,8.97
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,UNKNOWN,25,8.62
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,DOJI,17,5.86
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,BEARISH_ENGULFING,12,4.14
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,HAMMER,8,2.76
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,SHOOTING_STAR_BULL_BODY,8,2.76
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,STRONG_BEAR_CANDLE,7,2.41
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,SHOOTING_STAR,5,1.72
+reclaim_breakout,Reclaim Breakout,NONE,candle_pattern,HAMMER_BEAR_BODY,4,1.38
+reclaim_breakout,Reclaim Breakout,NONE,candle_side,BULL,183,63.1
+reclaim_breakout,Reclaim Breakout,NONE,candle_side,BEAR,65,22.41
+reclaim_breakout,Reclaim Breakout,NONE,candle_side,NEUTRAL,42,14.48
+reclaim_breakout,Reclaim Breakout,NONE,congestion_status,BOTH,135,46.55
+reclaim_breakout,Reclaim Breakout,NONE,congestion_status,PRE_BREAKOUT,89,30.69
+reclaim_breakout,Reclaim Breakout,NONE,congestion_status,FORMING_NOW,38,13.1
+reclaim_breakout,Reclaim Breakout,NONE,congestion_status,NONE,28,9.66
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,B,170,47.09
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,C,124,34.35
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,grade,A,67,18.56
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,C,182,50.42
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,B,138,38.23
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_grade,A,41,11.36
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,volume_contracting,False,239,66.2
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,volume_contracting,True,122,33.8
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,range_contracting,True,229,63.43
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,range_contracting,False,132,36.57
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,grade,B,442,53.25
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,grade,C,223,26.87
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,grade,A,165,19.88
@@ -216,24 +216,24 @@ pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,volume_contracting,False,528,63.61
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,volume_contracting,True,302,36.39
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,range_contracting,True,566,68.19
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,range_contracting,False,264,31.81
-pre_entry,Pre-Entry Watch,NONE,grade,B,226,51.6
-pre_entry,Pre-Entry Watch,NONE,grade,C,116,26.48
-pre_entry,Pre-Entry Watch,NONE,grade,A,96,21.92
-pre_entry,Pre-Entry Watch,NONE,compression_grade,B,167,38.13
-pre_entry,Pre-Entry Watch,NONE,compression_grade,C,157,35.84
-pre_entry,Pre-Entry Watch,NONE,compression_grade,A,114,26.03
-pre_entry,Pre-Entry Watch,NONE,volume_contracting,False,303,69.18
-pre_entry,Pre-Entry Watch,NONE,volume_contracting,True,135,30.82
-pre_entry,Pre-Entry Watch,NONE,range_contracting,True,285,65.07
-pre_entry,Pre-Entry Watch,NONE,range_contracting,False,153,34.93
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,grade,A,72,70.59
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,grade,B,30,29.41
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_grade,A,65,63.73
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_grade,B,37,36.27
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,volume_contracting,False,64,62.75
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,volume_contracting,True,38,37.25
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,range_contracting,True,70,68.63
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,range_contracting,False,32,31.37
+pre_entry,Pre-Entry Watch,NONE,grade,B,226,51.25
+pre_entry,Pre-Entry Watch,NONE,grade,C,117,26.53
+pre_entry,Pre-Entry Watch,NONE,grade,A,98,22.22
+pre_entry,Pre-Entry Watch,NONE,compression_grade,B,167,37.87
+pre_entry,Pre-Entry Watch,NONE,compression_grade,C,158,35.83
+pre_entry,Pre-Entry Watch,NONE,compression_grade,A,116,26.3
+pre_entry,Pre-Entry Watch,NONE,volume_contracting,False,305,69.16
+pre_entry,Pre-Entry Watch,NONE,volume_contracting,True,136,30.84
+pre_entry,Pre-Entry Watch,NONE,range_contracting,True,286,64.85
+pre_entry,Pre-Entry Watch,NONE,range_contracting,False,155,35.15
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,grade,A,72,69.9
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,grade,B,31,30.1
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_grade,A,65,63.11
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_grade,B,38,36.89
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,volume_contracting,False,65,63.11
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,volume_contracting,True,38,36.89
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,range_contracting,True,71,68.93
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,range_contracting,False,32,31.07
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,grade,A,197,71.9
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,grade,B,77,28.1
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,compression_grade,A,169,61.68
@@ -242,11 +242,11 @@ compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,volume_contracting,False
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,volume_contracting,True,98,35.77
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,range_contracting,True,176,64.23
 compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,range_contracting,False,98,35.77
-compression,Pre-Breakout Compression,NONE,grade,A,222,70.25
-compression,Pre-Breakout Compression,NONE,grade,B,94,29.75
-compression,Pre-Breakout Compression,NONE,compression_grade,A,231,73.1
-compression,Pre-Breakout Compression,NONE,compression_grade,B,85,26.9
-compression,Pre-Breakout Compression,NONE,volume_contracting,False,209,66.14
-compression,Pre-Breakout Compression,NONE,volume_contracting,True,107,33.86
-compression,Pre-Breakout Compression,NONE,range_contracting,True,213,67.41
-compression,Pre-Breakout Compression,NONE,range_contracting,False,103,32.59
+compression,Pre-Breakout Compression,NONE,grade,A,229,70.9
+compression,Pre-Breakout Compression,NONE,grade,B,94,29.1
+compression,Pre-Breakout Compression,NONE,compression_grade,A,236,73.07
+compression,Pre-Breakout Compression,NONE,compression_grade,B,87,26.93
+compression,Pre-Breakout Compression,NONE,volume_contracting,False,213,65.94
+compression,Pre-Breakout Compression,NONE,volume_contracting,True,110,34.06
+compression,Pre-Breakout Compression,NONE,range_contracting,True,218,67.49
+compression,Pre-Breakout Compression,NONE,range_contracting,False,105,32.51
