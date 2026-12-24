@@ -3001,7 +3001,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [CRWD](https://www.tradingview.com/chart/?symbol=CRWD) — US — signal 2026-08-28 @ 218.4000; max **-10.85%**; first -10% 2026-11-25; max favorable +31.41%; order UP_FIRST; sessions 82
 - [TXG.TO](https://www.tradingview.com/chart/?symbol=TSX%3ATXG) — Canada — signal 2026-09-22 @ 72.1600; max **-10.84%**; first -10% 2026-11-02; max favorable +-8.16%; order DOWN_ONLY; sessions 1
 - [BF-A](https://www.tradingview.com/chart/?symbol=BF-A) — US — signal 2026-08-20 @ 28.9600; max **-10.83%**; first -10% 2026-09-16; max favorable +10.76%; order DOWN_FIRST; sessions 88
-- [FOXA](https://www.tradingview.com/chart/?symbol=FOXA) — US — signal 2026-09-15 @ 67.5700; max **-10.82%**; first -10% 2026-10-01; max favorable +9.83%; order DOWN_ONLY; sessions 71
+- [FOXA](https://www.tradingview.com/chart/?symbol=FOXA) — US — signal 2026-09-15 @ 67.5700; max **-10.82%**; first -10% 2026-10-01; max favorable +9.81%; order DOWN_ONLY; sessions 71
 - [DBX](https://www.tradingview.com/chart/?symbol=DBX) — US — signal 2026-08-24 @ 34.8800; max **-10.81%**; first -10% 2026-09-28; max favorable +13.12%; order DOWN_FIRST; sessions 86
 - [PAA](https://www.tradingview.com/chart/?symbol=PAA) — US — signal 2026-08-28 @ 25.4800; max **-10.79%**; first -10% 2026-12-15; max favorable +4.98%; order DOWN_ONLY; sessions 82
 - [CNI](https://www.tradingview.com/chart/?symbol=CNI) — US — signal 2026-08-20 @ 128.2300; max **-10.78%**; first -10% 2026-10-07; max favorable +1.22%; order DOWN_ONLY; sessions 88
