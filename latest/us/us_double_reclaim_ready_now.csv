@@ -1,5 +1,4 @@
 symbol,status,grade,quality_score,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_spy_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-SYRE,READY_NOW,B,6,104.34,101.38,104.295,103.451,0.809,24.59,6.11,30,-2.79,0,1,1,PRE_BREAKOUT,True,True,True
-PRCH,READY_NOW,C,4,22.985,22.69,22.95,22.637,1.362,44.34,5.41,9,-1.13,0,1,1,PRE_BREAKOUT,True,True,True
-FLS,READY_NOW,C,4,84.51,82.21,83.03,82.089,1.133,16.25,7.74,30,-0.99,1,1,0,NONE,True,True,True
-NLY-PG,READY_NOW,D,5,24.91,24.68,24.787,24.623,0.658,6.32,0.84,14,-0.43,2,0,3,BOTH,True,True,True
+PRVA,READY_NOW,A,10,26.505,26.375,26.38,26.343,0.14,38.43,8.03,14,-0.02,2,0,2,BOTH,True,True,True
+HDB,READY_NOW,B,8,28.115,27.865,27.81,28.065,0.918,26.14,23.45,19,0.2,2,0,2,BOTH,True,True,True
+FORTY,READY_NOW,D,2,130.0,126.23,129.03,126.294,2.12,18.45,22.77,5,-2.17,0,0,2,BOTH,True,True,True
