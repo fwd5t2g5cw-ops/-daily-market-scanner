@@ -1,2 +1,1 @@
-symbol,market,status,delay,entry_price,stop,risk_pct,us_high_quality,reversal_date,reversal_close,reversal_high,reversal_low,prev5_high,clv,body_frac,vol_ratio20,vol_expand,ema20_reclaim_on_day1,prev5_high_reclaim_on_day1,score,target_1R,target_2R,both_highs
-TFPM.TO,CANADA,CONFIRMED_ENTRY,3,44.02000045776367,41.959999084472656,0.04679694120556738,False,2026-12-18,43.47999954223633,43.869998931884766,41.959999084472656,45.61000061035156,0.7958118215680204,0.5497378643685278,1.3523919530272404,True,False,False,6,46.08000183105469,48.1400032043457,False
+
