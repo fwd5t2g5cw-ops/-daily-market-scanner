@@ -3046,7 +3046,7 @@ The same stock can appear in multiple scanner categories; that is intentional.
 - [VRTX](https://www.tradingview.com/chart/?symbol=VRTX) — US — signal 2026-08-20 @ 540.2600; max **-10.40%**; first -10% 2026-10-13; max favorable +5.83%; order DOWN_ONLY; sessions 89
 - [HGTY](https://www.tradingview.com/chart/?symbol=HGTY) — US — signal 2026-08-24 @ 13.4000; max **-10.37%**; first -10% 2026-09-10; max favorable +44.86%; order DOWN_FIRST; sessions 87
 - [IFF](https://www.tradingview.com/chart/?symbol=IFF) — US — signal 2026-08-24 @ 85.8100; max **-10.36%**; first -10% 2026-12-16; max favorable +10.46%; order UP_FIRST; sessions 87
-- [0267](https://www.tradingview.com/chart/?symbol=HKEX%3A267) — HK — signal 2026-09-18 @ 13.0400; max **-10.35%**; first -10% 2026-10-23; max favorable +3.60%; order DOWN_ONLY; sessions 69
+- [0267](https://www.tradingview.com/chart/?symbol=HKEX%3A267) — HK — signal 2026-09-18 @ 13.0400; max **-10.35%**; first -10% 2026-10-23; max favorable +3.76%; order DOWN_ONLY; sessions 69
 - [AWR](https://www.tradingview.com/chart/?symbol=AWR) — US — signal 2026-08-20 @ 89.3100; max **-10.32%**; first -10% 2026-09-29; max favorable +5.97%; order DOWN_ONLY; sessions 89
 - [PAGP](https://www.tradingview.com/chart/?symbol=PAGP) — US — signal 2026-08-25 @ 27.1600; max **-10.31%**; first -10% 2026-12-15; max favorable +5.56%; order DOWN_ONLY; sessions 86
 - [HUM](https://www.tradingview.com/chart/?symbol=HUM) — US — signal 2026-09-11 @ 409.8000; max **-10.30%**; first -10% 2026-09-22; max favorable +12.72%; order DOWN_FIRST; sessions 74
