@@ -47,84 +47,84 @@ high_conviction,High Conviction Entry,NONE,ema20_distance_pct,5,0.937,0.796,0.21
 high_conviction,High Conviction Entry,NONE,breakout_age_days,5,14.6,17.0,10.0,18.0
 high_conviction,High Conviction Entry,NONE,undercut_vs_breakout_pct,5,-0.846,-1.02,-1.24,-0.31
 high_conviction,High Conviction Entry,NONE,congestion_score,5,1.4,2.0,1.0,2.0
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,quality_score,125,5.312,5.0,3.0,7.0
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,rs_pct,92,26.59,20.515,12.407,35.215
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,pct_below_52w_high,125,13.124,7.56,4.51,17.76
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,ema20_distance_pct,125,0.983,0.816,0.297,1.626
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,breakout_age_days,125,15.968,15.0,11.0,21.0
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,undercut_vs_breakout_pct,125,-1.349,-1.33,-2.09,-0.55
-ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_score,125,1.456,1.0,1.0,2.0
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,quality_score,287,5.132,5.0,3.0,7.0
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,rs_pct,235,21.228,15.72,8.66,27.86
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,pct_below_52w_high,287,11.77,6.43,3.915,15.14
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,ema20_distance_pct,287,1.023,0.88,0.463,1.498
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,breakout_age_days,287,16.599,16.0,11.0,22.0
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,undercut_vs_breakout_pct,287,-1.188,-1.14,-1.885,-0.425
-ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_score,287,1.488,1.0,1.0,2.0
-ready_now,Double Reclaim READY NOW,NONE,quality_score,203,5.97,5.0,4.0,8.0
-ready_now,Double Reclaim READY NOW,NONE,rs_pct,144,17.49,16.715,11.395,22.695
-ready_now,Double Reclaim READY NOW,NONE,pct_below_52w_high,203,8.44,5.41,3.16,9.84
-ready_now,Double Reclaim READY NOW,NONE,ema20_distance_pct,203,0.931,0.774,0.306,1.4
-ready_now,Double Reclaim READY NOW,NONE,breakout_age_days,203,14.719,13.0,9.5,19.0
-ready_now,Double Reclaim READY NOW,NONE,undercut_vs_breakout_pct,203,-1.123,-1.07,-1.835,-0.275
-ready_now,Double Reclaim READY NOW,NONE,congestion_score,203,1.842,2.0,1.0,2.0
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,quality_score,236,4.441,4.0,3.0,6.0
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,high_conviction_score,236,5.008,4.5,3.0,6.0
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,rs_pct,185,22.353,17.73,10.7,27.96
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,pct_below_52w_high,236,12.663,7.465,4.21,16.615
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,ema20_distance_pct,236,1.654,1.841,1.066,2.268
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,breakout_age_days,236,13.377,12.0,7.0,19.0
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,undercut_vs_breakout_pct,236,-0.776,-0.535,-1.222,-0.138
-reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,congestion_score,236,1.458,1.0,1.0,2.0
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,quality_score,482,4.234,4.0,3.0,6.0
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,high_conviction_score,482,4.983,5.0,3.0,6.0
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,rs_pct,385,19.588,14.3,8.49,24.86
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,pct_below_52w_high,482,10.895,6.125,3.558,15.075
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,ema20_distance_pct,482,1.663,1.827,1.134,2.265
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,breakout_age_days,482,13.187,12.0,7.0,18.0
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,undercut_vs_breakout_pct,482,-0.754,-0.57,-1.24,-0.103
-reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_score,482,1.467,1.0,1.0,2.0
-reclaim_breakout,Reclaim Breakout,NONE,quality_score,288,4.368,4.0,3.0,5.0
-reclaim_breakout,Reclaim Breakout,NONE,high_conviction_score,288,4.812,5.0,3.0,6.0
-reclaim_breakout,Reclaim Breakout,NONE,rs_pct,202,17.18,14.875,9.178,21.093
-reclaim_breakout,Reclaim Breakout,NONE,pct_below_52w_high,288,8.666,5.7,3.105,10.897
-reclaim_breakout,Reclaim Breakout,NONE,ema20_distance_pct,288,1.743,1.972,1.169,2.373
-reclaim_breakout,Reclaim Breakout,NONE,breakout_age_days,288,10.924,9.0,5.0,15.0
-reclaim_breakout,Reclaim Breakout,NONE,undercut_vs_breakout_pct,288,-0.685,-0.49,-1.14,-0.01
-reclaim_breakout,Reclaim Breakout,NONE,congestion_score,288,1.649,2.0,1.0,2.0
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,quality_score,365,6.137,6.0,5.0,7.0
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_score,365,5.515,5.0,4.0,7.0
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,rs_pct,365,26.608,14.26,7.87,25.5
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,pct_below_52w_high,365,5.207,4.27,2.85,6.9
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,ema20_distance_pct,365,4.645,4.88,2.96,6.54
-pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,distance_to_breakout_pct,365,3.035,3.31,1.89,4.17
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,quality_score,124,5.323,5.0,3.0,7.0
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,rs_pct,91,26.795,21.07,12.715,35.31
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,pct_below_52w_high,124,13.183,7.565,4.508,17.85
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,ema20_distance_pct,124,0.984,0.803,0.296,1.63
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,breakout_age_days,124,16.0,15.0,11.0,21.0
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,undercut_vs_breakout_pct,124,-1.354,-1.37,-2.12,-0.545
+ready_now,Double Reclaim READY NOW,UP10_BEFORE_DOWN10,congestion_score,124,1.452,1.0,1.0,2.0
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,quality_score,286,5.143,5.0,3.0,7.0
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,rs_pct,234,21.271,15.805,8.65,27.91
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,pct_below_52w_high,286,11.778,6.4,3.897,15.36
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,ema20_distance_pct,286,1.021,0.88,0.462,1.492
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,breakout_age_days,286,16.601,16.0,11.0,22.0
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,undercut_vs_breakout_pct,286,-1.187,-1.14,-1.887,-0.422
+ready_now,Double Reclaim READY NOW,DOWN10_BEFORE_UP10,congestion_score,286,1.493,1.0,1.0,2.0
+ready_now,Double Reclaim READY NOW,NONE,quality_score,205,5.941,5.0,4.0,8.0
+ready_now,Double Reclaim READY NOW,NONE,rs_pct,146,17.38,16.64,11.012,22.607
+ready_now,Double Reclaim READY NOW,NONE,pct_below_52w_high,205,8.432,5.47,3.16,9.84
+ready_now,Double Reclaim READY NOW,NONE,ema20_distance_pct,205,0.933,0.796,0.315,1.405
+ready_now,Double Reclaim READY NOW,NONE,breakout_age_days,205,14.712,13.0,10.0,19.0
+ready_now,Double Reclaim READY NOW,NONE,undercut_vs_breakout_pct,205,-1.122,-1.07,-1.81,-0.28
+ready_now,Double Reclaim READY NOW,NONE,congestion_score,205,1.834,2.0,1.0,2.0
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,quality_score,235,4.447,4.0,3.0,6.0
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,high_conviction_score,235,5.017,5.0,3.0,6.0
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,rs_pct,184,22.38,17.845,10.7,27.983
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,pct_below_52w_high,235,12.687,7.53,4.2,16.63
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,ema20_distance_pct,235,1.65,1.84,1.062,2.266
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,breakout_age_days,235,13.349,12.0,7.0,19.0
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,undercut_vs_breakout_pct,235,-0.777,-0.55,-1.225,-0.135
+reclaim_breakout,Reclaim Breakout,UP10_BEFORE_DOWN10,congestion_score,235,1.464,1.0,1.0,2.0
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,quality_score,479,4.242,4.0,3.0,6.0
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,high_conviction_score,479,4.983,5.0,3.0,6.0
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,rs_pct,382,19.557,14.31,8.355,24.817
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,pct_below_52w_high,479,10.911,6.11,3.565,15.185
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,ema20_distance_pct,479,1.663,1.825,1.136,2.266
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,breakout_age_days,479,13.186,12.0,7.0,18.0
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,undercut_vs_breakout_pct,479,-0.754,-0.57,-1.24,-0.105
+reclaim_breakout,Reclaim Breakout,DOWN10_BEFORE_UP10,congestion_score,479,1.472,1.0,1.0,2.0
+reclaim_breakout,Reclaim Breakout,NONE,quality_score,290,4.341,4.0,3.0,5.0
+reclaim_breakout,Reclaim Breakout,NONE,high_conviction_score,290,4.81,5.0,3.0,6.0
+reclaim_breakout,Reclaim Breakout,NONE,rs_pct,204,17.1,14.85,9.133,21.078
+reclaim_breakout,Reclaim Breakout,NONE,pct_below_52w_high,290,8.66,5.77,3.11,10.79
+reclaim_breakout,Reclaim Breakout,NONE,ema20_distance_pct,290,1.743,1.97,1.167,2.375
+reclaim_breakout,Reclaim Breakout,NONE,breakout_age_days,290,10.938,9.0,5.0,15.0
+reclaim_breakout,Reclaim Breakout,NONE,undercut_vs_breakout_pct,290,-0.686,-0.49,-1.14,-0.01
+reclaim_breakout,Reclaim Breakout,NONE,congestion_score,290,1.628,2.0,1.0,2.0
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,quality_score,364,6.135,6.0,5.0,7.0
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,compression_score,364,5.516,5.5,4.0,7.0
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,rs_pct,364,26.622,14.235,7.86,25.512
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,pct_below_52w_high,364,5.21,4.27,2.845,6.918
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,ema20_distance_pct,364,4.645,4.885,2.95,6.54
+pre_entry,Pre-Entry Watch,UP10_BEFORE_DOWN10,distance_to_breakout_pct,364,3.033,3.305,1.89,4.17
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,quality_score,833,6.333,6.0,5.0,7.0
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,compression_score,833,5.748,6.0,5.0,7.0
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,rs_pct,833,19.417,13.39,7.79,23.91
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,pct_below_52w_high,833,5.024,4.21,3.06,5.78
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,ema20_distance_pct,833,4.084,4.21,2.06,6.1
 pre_entry,Pre-Entry Watch,DOWN10_BEFORE_UP10,distance_to_breakout_pct,833,3.071,3.35,2.09,4.25
-pre_entry,Pre-Entry Watch,NONE,quality_score,442,6.498,6.0,5.0,8.0
-pre_entry,Pre-Entry Watch,NONE,compression_score,442,6.215,6.0,5.0,8.0
-pre_entry,Pre-Entry Watch,NONE,rs_pct,442,16.904,10.205,6.592,20.01
-pre_entry,Pre-Entry Watch,NONE,pct_below_52w_high,442,5.016,4.13,2.232,7.098
-pre_entry,Pre-Entry Watch,NONE,ema20_distance_pct,442,3.744,3.575,1.83,5.742
-pre_entry,Pre-Entry Watch,NONE,distance_to_breakout_pct,442,2.23,2.085,1.012,3.435
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,quality_score,110,8.191,8.0,7.0,9.0
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_score,110,7.845,8.0,7.0,8.0
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,rs_pct,110,15.491,12.54,8.193,19.865
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,pct_below_52w_high,110,2.651,1.86,1.492,3.165
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,ema20_distance_pct,110,3.221,3.415,2.913,3.788
-compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,distance_to_breakout_pct,110,1.378,1.505,1.13,1.73
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,quality_score,276,8.174,8.0,7.0,9.0
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,compression_score,276,7.899,8.0,7.0,8.0
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,rs_pct,276,16.071,13.035,8.633,20.212
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,pct_below_52w_high,276,2.319,1.795,1.42,2.103
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,ema20_distance_pct,276,2.985,3.19,2.558,3.603
-compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,distance_to_breakout_pct,276,1.416,1.535,1.13,1.8
-compression,Pre-Breakout Compression,NONE,quality_score,328,8.32,8.0,7.0,9.0
-compression,Pre-Breakout Compression,NONE,compression_score,328,8.11,8.0,7.0,9.0
-compression,Pre-Breakout Compression,NONE,rs_pct,328,17.626,13.3,7.557,21.277
-compression,Pre-Breakout Compression,NONE,pct_below_52w_high,328,2.675,1.805,1.255,3.522
-compression,Pre-Breakout Compression,NONE,ema20_distance_pct,328,2.793,3.155,2.295,3.632
-compression,Pre-Breakout Compression,NONE,distance_to_breakout_pct,328,1.238,1.385,0.75,1.732
+pre_entry,Pre-Entry Watch,NONE,quality_score,437,6.513,6.0,5.0,8.0
+pre_entry,Pre-Entry Watch,NONE,compression_score,437,6.236,6.0,5.0,8.0
+pre_entry,Pre-Entry Watch,NONE,rs_pct,437,16.692,10.07,6.57,19.62
+pre_entry,Pre-Entry Watch,NONE,pct_below_52w_high,437,4.95,4.12,2.12,6.99
+pre_entry,Pre-Entry Watch,NONE,ema20_distance_pct,437,3.734,3.58,1.83,5.72
+pre_entry,Pre-Entry Watch,NONE,distance_to_breakout_pct,437,2.209,2.06,1.0,3.39
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,quality_score,109,8.202,8.0,7.0,9.0
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,compression_score,109,7.853,8.0,7.0,8.0
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,rs_pct,109,15.52,12.55,8.13,19.97
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,pct_below_52w_high,109,2.652,1.86,1.49,3.17
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,ema20_distance_pct,109,3.215,3.41,2.9,3.78
+compression,Pre-Breakout Compression,UP10_BEFORE_DOWN10,distance_to_breakout_pct,109,1.374,1.5,1.11,1.73
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,quality_score,275,8.175,8.0,7.0,9.0
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,compression_score,275,7.902,8.0,7.0,8.0
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,rs_pct,275,15.944,13.01,8.605,20.08
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,pct_below_52w_high,275,2.321,1.8,1.42,2.105
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,ema20_distance_pct,275,2.982,3.19,2.555,3.6
+compression,Pre-Breakout Compression,DOWN10_BEFORE_UP10,distance_to_breakout_pct,275,1.415,1.53,1.13,1.8
+compression,Pre-Breakout Compression,NONE,quality_score,324,8.306,8.0,7.0,9.0
+compression,Pre-Breakout Compression,NONE,compression_score,324,8.102,8.0,7.0,9.0
+compression,Pre-Breakout Compression,NONE,rs_pct,324,17.434,13.085,7.518,21.188
+compression,Pre-Breakout Compression,NONE,pct_below_52w_high,324,2.681,1.81,1.255,3.522
+compression,Pre-Breakout Compression,NONE,ema20_distance_pct,324,2.788,3.145,2.295,3.632
+compression,Pre-Breakout Compression,NONE,distance_to_breakout_pct,324,1.235,1.38,0.75,1.74
