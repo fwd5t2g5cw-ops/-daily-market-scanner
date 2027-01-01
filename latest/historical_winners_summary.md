@@ -7,11 +7,11 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 
 | Market | Symbol | First seen | First breakout | Initial level | Max snapshot | Max gain | False break | Reclaim | Second breakout | TradingView |
 |---|---|---:|---:|---:|---:|---:|---|---:|---:|---|
-| US | **XERS** | 2026-09-25 | 2026-10-06 | 9.2 | 20.945 (2026-12-29) | **127.66%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AXERS) |
+| US | **XERS** | 2026-09-25 | 2026-10-06 | 9.2 | 20.95 (2026-12-31) | **127.72%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AXERS) |
 | HK | **3774.HK** | 2026-10-10 | 2026-10-10 | 25.6 | 53.4 (2026-12-24) | **108.59%** | 2026-12-29 (BREAKOUT+EMA20) | 2026-12-31 | 2026-12-31 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A3774) |
 | HK | **2299.HK** | 2026-09-25 | 2026-11-10 | 6.082 | 12.12 (2026-12-29) | **99.28%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2299) |
 | US | **CDNA** | 2026-08-23 | 2026-08-25 | 49.76 | 88.1 (2026-12-18) | **77.05%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACDNA) |
-| US | **CRCT** | 2026-09-25 | 2026-10-05 | 6.27 | 10.6 (2026-12-25) | **69.06%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACRCT) |
+| US | **CRCT** | 2026-09-25 | 2026-10-05 | 6.27 | 10.6 (2026-12-25) | **69.06%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACRCT) |
 | US | **ZS** | 2026-09-17 | 2026-09-17 | 180.8 | 304.55 (2026-12-30) | **68.45%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AZS) |
 | US | **GMAB** | 2026-08-24 | 2026-09-02 | 34.185 | 57.29 (2026-10-28) | **67.59%** | 2026-09-09 (BREAKOUT) | 2026-09-15 | 2026-09-16 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AGMAB) |
 | HK | **1112.HK** | 2026-08-21 | 2026-09-16 | 16.38 | 26.66 (2026-11-18) | **62.76%** | 2026-09-17 (BREAKOUT+EMA20) | 2026-09-22 | 2026-09-22 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1112) |
@@ -123,12 +123,12 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **ROIV** | 2026-08-20 | 2026-09-11 | 37.97 | 45.93 (2026-12-08) | **20.96%** | 2026-09-22 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AROIV) |
 | US | **UGP** | 2026-08-20 | 2026-08-24 | 6.59 | 7.97 (2026-10-22) | **20.94%** | 2026-09-25 (BREAKOUT+EMA20) | 2026-10-02 | 2026-10-02 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUGP) |
 | US | **CRL** | 2026-08-25 | 2026-10-06 | 300.59 | 363.49 (2026-12-04) | **20.93%** | 2026-10-16 (BREAKOUT) | 2026-10-20 | 2026-10-20 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACRL) |
+| US | **ONC** | 2026-08-20 | 2026-10-22 | 379.2 | 458.28 (2026-12-31) | **20.85%** | 2026-10-30 (BREAKOUT) | 2026-11-06 | 2026-11-06 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AONC) |
 | US | **USPH** | 2026-08-20 | 2026-09-17 | 82.938 | 100.16 (2026-11-11) | **20.76%** | 2026-10-27 (BREAKOUT) | 2026-11-04 | 2026-11-04 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUSPH) |
 | US | **SEPN** | 2026-08-20 | 2026-12-21 | 45.6 | 55.0 (2026-12-24) | **20.61%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASEPN) |
 | Canada | **X.TO** | 2026-09-03 | 2026-10-20 | 54.94 | 66.21 (2026-12-29) | **20.51%** | 2026-12-03 (BREAKOUT) | 2026-12-04 | 2026-12-04 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AX) |
 | US | **HDB** | 2026-11-10 | 2026-11-10 | 24.0 | 28.895 (2026-12-15) | **20.4%** | 2026-12-11 (BREAKOUT) | 2026-12-12 | 2026-12-12 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AHDB) |
 | US | **PBR-A** | 2026-09-04 | 2026-09-15 | 19.21 | 23.1 (2026-10-21) | **20.25%** | 2026-11-05 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3APBR-A) |
-| US | **ONC** | 2026-08-20 | 2026-10-22 | 379.2 | 455.72 (2026-12-30) | **20.18%** | 2026-10-30 (BREAKOUT) | 2026-11-06 | 2026-11-06 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AONC) |
 | US | **CDW** | 2026-09-14 | 2026-10-26 | 158.05 | 189.69 (2026-12-30) | **20.02%** | 2026-10-30 (BREAKOUT+EMA20) | 2026-11-18 | 2026-11-18 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACDW) |
 | US | **NCNO** | 2026-08-20 | 2026-08-20 | 19.705 | 23.64 (2026-09-03) | **19.97%** | 2026-09-10 (BREAKOUT+EMA20) | 2026-09-14 | 2026-09-14 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANCNO) |
 | Canada | **NWC.TO** | 2026-09-21 | 2026-09-28 | 53.77 | 64.5 (2026-12-30) | **19.96%** | 2026-12-01 (BREAKOUT+EMA20) | 2026-12-11 | 2026-12-11 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ANWC) |
@@ -206,15 +206,16 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **WAT** | 2026-08-20 | 2026-09-17 | 420.26 | 487.0 (2026-12-21) | **15.88%** | 2026-10-01 (BREAKOUT) | 2026-10-05 | 2026-10-05 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWAT) |
 | HK | **2386.HK** | 2026-10-15 | 2026-10-15 | 5.515 | 6.39 (2026-12-30) | **15.87%** | 2026-10-16 (BREAKOUT) | 2026-12-17 | 2026-12-17 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2386) |
 | Canada | **LNF.TO** | 2026-10-15 | 2026-10-15 | 25.25 | 29.25 (2026-11-06) | **15.84%** | 2026-11-17 (BREAKOUT) | 2026-11-25 | 2026-11-25 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ALNF) |
+| US | **ZIM** | 2026-08-23 | 2026-09-11 | 29.56 | 34.22 (2026-12-31) | **15.76%** | 2026-09-24 (BREAKOUT) | 2026-10-01 | 2026-10-01 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AZIM) |
 | US | **MANH** | 2026-09-01 | 2026-10-23 | 227.03 | 262.81 (2026-12-08) | **15.76%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMANH) |
 | US | **NVAX** | 2026-09-25 | 2026-10-12 | 11.09 | 12.83 (2026-10-13) | **15.69%** | 2026-10-19 (BREAKOUT+EMA20) | 2026-10-20 | 2026-10-20 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANVAX) |
 | US | **ISRG** | 2026-10-14 | 2026-10-14 | 416.81 | 482.17 (2026-11-04) | **15.68%** | 2026-11-03 (BREAKOUT) | 2026-11-04 | 2026-11-04 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AISRG) |
 | HK | **1910.HK** | 2026-11-07 | 2026-11-07 | 13.59 | 15.72 (2026-12-02) | **15.67%** | 2026-12-11 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1910) |
+| US | **VRSN** | 2026-09-15 | 2026-09-18 | 302.98 | 349.95 (2026-12-31) | **15.5%** | 2026-12-10 (BREAKOUT) | 2026-12-15 | 2026-12-15 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVRSN) |
 | US | **WTRG** | 2026-08-20 | 2026-09-02 | 41.3 | 47.665 (2026-12-11) | **15.41%** | 2026-11-23 (BREAKOUT) | 2026-11-24 | 2026-11-24 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWTRG) |
 | US | **CGON** | 2026-08-20 | 2026-12-01 | 80.97 | 93.43 (2026-12-02) | **15.39%** | 2026-12-10 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACGON) |
 | US | **LBTYB** | 2026-12-17 | 2026-12-17 | 13.05 | 15.05 (2026-12-18) | **15.33%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALBTYB) |
 | HK | **2648.HK** | 2026-11-13 | 2026-11-13 | 68.05 | 78.45 (2026-12-15) | **15.28%** | 2026-12-24 (BREAKOUT+EMA20) | 2026-12-29 | 2026-12-29 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2648) |
-| US | **VRSN** | 2026-09-15 | 2026-09-18 | 302.98 | 349.09 (2026-12-29) | **15.22%** | 2026-12-10 (BREAKOUT) | 2026-12-15 | 2026-12-15 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVRSN) |
 | US | **SHEL** | 2026-08-20 | 2026-08-20 | 93.65 | 107.67 (2026-10-30) | **14.97%** | 2026-10-01 (BREAKOUT) | 2026-10-06 | 2026-10-06 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASHEL) |
 | US | **TMO** | 2026-08-23 | 2026-09-15 | 634.7 | 729.65 (2026-12-29) | **14.96%** | 2026-10-06 (BREAKOUT) | 2026-10-14 | 2026-10-14 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATMO) |
 | US | **BULL** | 2026-09-01 | 2026-09-01 | 8.7 | 10.0 (2026-09-03) | **14.94%** | 2026-09-17 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ABULL) |
@@ -246,7 +247,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | HK | **0023.HK** | 2026-08-21 | 2026-08-25 | 17.3 | 19.74 (2026-09-28) | **14.1%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0023) |
 | US | **VTRS** | 2026-09-24 | 2026-10-20 | 18.253 | 20.82 (2026-11-13) | **14.06%** | 2026-10-23 (BREAKOUT) | 2026-10-28 | 2026-10-28 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVTRS) |
 | US | **FROG** | 2026-10-09 | 2026-11-23 | 105.76 | 120.58 (2026-12-29) | **14.01%** | 2026-11-24 (BREAKOUT) | 2026-11-27 | 2026-11-27 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFROG) |
-| US | **ZIM** | 2026-08-23 | 2026-09-11 | 29.56 | 33.69 (2026-12-30) | **13.97%** | 2026-09-24 (BREAKOUT) | 2026-10-01 | 2026-10-01 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AZIM) |
 | Canada | **TA.TO** | 2026-11-10 | 2026-12-10 | 19.66 | 22.38 (2026-12-24) | **13.84%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ATA) |
 | US | **FIZZ** | 2026-10-21 | 2026-10-26 | 35.47 | 40.38 (2026-12-10) | **13.84%** | 2026-11-19 (BREAKOUT) | 2026-11-20 | 2026-11-20 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFIZZ) |
 | Canada | **TLO.TO** | 2026-09-15 | 2026-09-15 | 8.54 | 9.72 (2026-09-21) | **13.82%** | 2026-10-19 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ATLO) |
@@ -275,6 +275,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **TSCO** | 2026-08-23 | 2026-08-23 | 34.87 | 39.45 (2026-11-24) | **13.13%** | 2026-09-03 (BREAKOUT) | 2026-09-04 | 2026-09-04 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ATSCO) |
 | HK | **1333.HK** | 2026-11-05 | 2026-11-05 | 16.12 | 18.22 (2026-11-06) | **13.03%** | 2026-11-17 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1333) |
 | US | **REPL** | 2026-08-28 | 2026-08-28 | 14.14 | 15.98 (2026-09-02) | **13.01%** | 2026-09-11 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AREPL) |
+| US | **WEN** | 2026-11-20 | 2026-12-12 | 9.01 | 10.18 (2026-12-31) | **12.99%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AWEN) |
 | US | **TNK** | 2026-08-25 | 2026-09-09 | 94.44 | 106.69 (2026-10-08) | **12.97%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATNK) |
 | US | **EW** | 2026-11-02 | 2026-11-10 | 95.34 | 107.67 (2026-12-04) | **12.93%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AEW) |
 | US | **DGX** | 2026-08-20 | 2026-08-23 | 242.39 | 273.63 (2026-12-30) | **12.89%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ADGX) |
@@ -344,14 +345,14 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **DLX** | 2026-11-10 | 2026-11-10 | 24.5 | 27.16 (2026-11-16) | **10.86%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ADLX) |
 | Canada | **DXT.TO** | 2026-10-09 | 2026-10-30 | 18.17 | 20.13 (2026-11-11) | **10.79%** | 2026-11-12 (BREAKOUT) | 2026-12-03 | 2026-12-03 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ADXT) |
 | Canada | **NPI.TO** | 2026-10-01 | 2026-11-13 | 23.266 | 25.77 (2026-12-03) | **10.76%** | 2026-12-17 (BREAKOUT) | 2026-12-18 | 2026-12-18 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ANPI) |
-| US | **LBTYK** | 2026-12-17 | 2026-12-17 | 10.97 | 12.15 (2026-12-21) | **10.76%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALBTYK) |
+| US | **LBTYK** | 2026-12-17 | 2026-12-17 | 10.97 | 12.15 (2026-12-21) | **10.76%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALBTYK) |
 | US | **PCVX** | 2026-08-20 | 2026-10-12 | 63.83 | 70.675 (2026-10-12) | **10.72%** | 2026-10-16 (BREAKOUT+EMA20) | 2026-10-20 | 2026-10-20 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3APCVX) |
 | US | **COIN** | 2026-09-21 | 2026-09-21 | 181.49 | 200.95 (2026-09-21) | **10.72%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACOIN) |
 | US | **SNY** | 2026-11-12 | 2026-11-24 | 48.96 | 54.195 (2026-12-24) | **10.69%** | 2026-12-16 (BREAKOUT) | 2026-12-21 | 2026-12-21 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASNY) |
 | US | **COR** | 2026-09-02 | 2026-09-02 | 328.353 | 363.36 (2026-12-08) | **10.66%** | 2026-09-08 (BREAKOUT) | 2026-11-11 | 2026-11-11 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACOR) |
 | US | **COLM** | 2026-11-11 | 2026-11-13 | 73.03 | 80.79 (2026-11-25) | **10.63%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACOLM) |
 | HK | **0177.HK** | 2026-09-25 | 2026-10-14 | 10.69 | 11.82 (2026-12-31) | **10.57%** | 2026-10-22 (BREAKOUT) | 2026-11-03 | 2026-11-03 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0177) |
-| US | **VSTS** | 2026-11-02 | 2026-12-08 | 15.43 | 17.06 (2026-12-17) | **10.56%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AVSTS) |
+| US | **VSTS** | 2026-11-02 | 2026-12-08 | 15.43 | 17.06 (2026-12-17) | **10.56%** | 2026-12-31 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AVSTS) |
 | US | **CPAY** | 2026-08-20 | 2026-11-10 | 425.95 | 470.85 (2026-12-24) | **10.54%** | 2026-11-19 (EMA20) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACPAY) |
 | Canada | **LGD.TO** | 2026-08-28 | 2026-09-11 | 2.0 | 2.21 (2026-09-25) | **10.5%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ALGD) |
 | US | **SWK** | 2026-08-20 | 2026-11-11 | 104.68 | 115.59 (2026-11-11) | **10.42%** | 2026-11-19 (BREAKOUT+EMA20) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASWK) |
@@ -379,7 +380,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **GPGI** | 2026-12-02 | 2026-12-02 | 14.537 | 15.98 (2026-12-04) | **9.93%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AGPGI) |
 | US | **CAH** | 2026-09-02 | 2026-11-09 | 258.3 | 283.87 (2026-11-16) | **9.9%** | 2026-12-12 (EMA20) | 2026-12-18 | 2026-12-18 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACAH) |
 | US | **MRSH** | 2026-08-20 | 2026-11-03 | 198.49 | 218.04 (2026-11-27) | **9.85%** | 2026-11-17 (BREAKOUT) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AMRSH) |
-| US | **WEN** | 2026-11-20 | 2026-12-12 | 9.01 | 9.892 (2026-12-30) | **9.79%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AWEN) |
 | US | **AIZ** | 2026-08-20 | 2026-11-04 | 297.76 | 326.88 (2026-11-27) | **9.78%** | 2026-11-20 (BREAKOUT) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAIZ) |
 | HK | **2506.HK** | 2026-12-24 | 2026-12-24 | 81.55 | 89.5 (2026-12-24) | **9.75%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2506) |
 | US | **ALC** | 2026-08-20 | 2026-08-20 | 71.815 | 78.79 (2026-11-27) | **9.71%** | 2026-08-23 (BREAKOUT) | 2026-11-18 | 2026-11-18 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AALC) |
@@ -557,8 +557,8 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **SID** | 2026-10-09 | 2026-10-09 | 1.19 | 1.275 (2026-10-09) | **7.14%** | 2026-10-15 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASID) |
 | US | **LTC** | 2026-08-20 | 2026-09-14 | 42.607 | 45.65 (2026-11-05) | **7.14%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ALTC) |
 | Canada | **RCI-A.TO** | 2026-12-09 | 2026-12-18 | 53.17 | 56.96 (2026-12-31) | **7.13%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ARCI.A) |
-| US | **MGRT** | 2026-12-30 | 2026-12-30 | 160.0 | 171.4 (2026-12-30) | **7.13%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMGRT) |
-| US | **LLYVA** | 2026-08-20 | 2026-11-24 | 106.055 | 113.62 (2026-12-24) | **7.13%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALLYVA) |
+| US | **MGRT** | 2026-12-30 | 2026-12-30 | 160.0 | 171.4 (2026-12-30) | **7.13%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMGRT) |
+| US | **LLYVA** | 2026-08-20 | 2026-11-24 | 106.055 | 113.62 (2026-12-24) | **7.13%** | 2026-12-31 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALLYVA) |
 | Canada | **XTC.TO** | 2026-08-20 | 2026-12-11 | 8.71 | 9.33 (2026-12-23) | **7.12%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AXTC) |
 | Canada | **GEI.TO** | 2026-08-20 | 2026-10-15 | 32.99 | 35.34 (2026-12-30) | **7.12%** | 2026-11-04 (EMA20) | 2026-11-13 | 2026-12-03 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AGEI) |
 | US | **SARO** | 2026-12-03 | 2026-12-03 | 27.74 | 29.71 (2026-12-03) | **7.1%** | 2026-12-22 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASARO) |
@@ -567,7 +567,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **ECPG** | 2026-08-23 | 2026-11-09 | 104.98 | 112.33 (2026-11-11) | **7.0%** | 2026-11-16 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AECPG) |
 | US | **RLI** | 2026-08-20 | 2026-11-02 | 66.91 | 71.58 (2026-11-20) | **6.98%** | 2026-12-03 (EMA20) | 2026-12-04 | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ARLI) |
 | US | **NIQ** | 2026-10-15 | 2026-10-26 | 19.69 | 21.06 (2026-11-11) | **6.96%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ANIQ) |
-| US | **SBRA** | 2026-08-28 | 2026-11-09 | 21.19 | 22.66 (2026-12-24) | **6.94%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASBRA) |
+| US | **SBRA** | 2026-08-28 | 2026-11-09 | 21.19 | 22.66 (2026-12-24) | **6.94%** | 2026-12-31 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASBRA) |
 | Canada | **CRON.TO** | 2026-08-20 | 2026-09-22 | 4.61 | 4.93 (2026-11-04) | **6.94%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ACRON) |
 | US | **BIPC** | 2026-11-20 | 2026-11-20 | 40.295 | 43.09 (2026-11-20) | **6.94%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ABIPC) |
 | US | **AD** | 2026-12-25 | 2026-12-25 | 35.31 | 37.76 (2026-12-25) | **6.94%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAD) |
@@ -612,7 +612,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **THG** | 2026-08-20 | 2026-10-23 | 236.07 | 251.02 (2026-11-16) | **6.33%** | 2026-11-19 (EMA20) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATHG) |
 | US | **SE** | 2026-08-20 | 2026-08-20 | 115.9 | 123.23 (2026-08-25) | **6.32%** | 2026-08-24 (BREAKOUT) | 2026-08-25 | 2026-08-25 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASE) |
 | HK | **3968.HK** | 2026-08-21 | 2026-09-01 | 51.45 | 54.7 (2026-11-17) | **6.32%** | 2026-09-16 (BREAKOUT) | 2026-10-13 | 2026-10-13 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A3968) |
-| US | **NXST** | 2026-11-26 | 2026-11-26 | 200.83 | 213.48 (2026-12-01) | **6.3%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANXST) |
+| US | **NXST** | 2026-11-26 | 2026-11-26 | 200.83 | 213.48 (2026-12-01) | **6.3%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANXST) |
 | US | **FCX** | 2026-08-20 | 2026-08-28 | 72.105 | 76.62 (2026-09-08) | **6.26%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AFCX) |
 | Canada | **TOT.TO** | 2026-09-01 | 2026-10-20 | 37.9 | 40.27 (2026-10-30) | **6.25%** | 2026-11-02 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ATOT) |
 | Canada | **ARG.TO** | 2026-08-23 | 2026-09-09 | 8.48 | 9.01 (2026-09-22) | **6.25%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AARG) |
@@ -626,6 +626,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **PG** | 2026-10-14 | 2026-11-04 | 166.85 | 177.09 (2026-12-08) | **6.14%** | 2026-11-20 (BREAKOUT) | 2026-11-24 | 2026-11-24 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3APG) |
 | Canada | **POU.TO** | 2026-09-01 | 2026-09-15 | 32.98 | 34.99 (2026-10-30) | **6.09%** | 2026-09-21 (BREAKOUT+EMA20) | 2026-10-28 | 2026-10-28 | [Open](https://www.tradingview.com/chart/?symbol=TSX%3APOU) |
 | US | **MAR** | 2026-10-19 | 2026-11-03 | 407.34 | 432.09 (2026-12-08) | **6.08%** | 2026-11-20 (EMA20) | 2026-11-23 | 2026-11-23 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AMAR) |
+| US | **ANET** | 2026-08-20 | 2026-10-07 | 214.89 | 227.93 (2026-12-31) | **6.07%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AANET) |
 | US | **UAN** | 2026-08-26 | 2026-09-03 | 128.43 | 136.21 (2026-09-17) | **6.06%** | 2026-09-18 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUAN) |
 | US | **NTR** | 2026-08-26 | 2026-09-04 | 76.11 | 80.72 (2026-09-09) | **6.06%** | 2026-09-14 (BREAKOUT) | 2026-09-15 | 2026-09-15 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ANTR) |
 | US | **WT** | 2026-08-20 | 2026-08-28 | 23.47 | 24.89 (2026-09-04) | **6.05%** | 2026-09-09 (BREAKOUT) | 2026-09-10 | 2026-09-10 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWT) |
@@ -962,7 +963,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | HK | **0270.HK** | 2026-09-02 | 2026-09-08 | 8.85 | 9.075 (2026-10-14) | **2.54%** | 2026-09-21 (BREAKOUT) | 2026-09-28 | 2026-09-29 | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0270) |
 | US | **RKT** | 2026-12-21 | 2026-12-21 | 15.4 | 15.79 (2026-12-21) | **2.53%** | 2026-12-23 (BREAKOUT) | 2026-12-24 | 2026-12-24 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ARKT) |
 | US | **RHP** | 2026-08-24 | 2026-11-16 | 137.46 | 140.94 (2026-12-04) | **2.53%** | 2026-11-17 (BREAKOUT) | 2026-12-02 | 2026-12-02 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ARHP) |
-| US | **AMRZ** | 2026-12-25 | 2026-12-25 | 44.59 | 45.72 (2026-12-25) | **2.53%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMRZ) |
+| US | **AMRZ** | 2026-12-25 | 2026-12-25 | 44.59 | 45.72 (2026-12-25) | **2.53%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMRZ) |
 | US | **CWK** | 2026-08-23 | 2026-08-23 | 14.48 | 14.845 (2026-08-25) | **2.52%** | 2026-08-28 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACWK) |
 | US | **AMG** | 2026-08-20 | 2026-10-22 | 395.0 | 404.97 (2026-12-08) | **2.52%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMG) |
 | US | **OSCR** | 2026-08-23 | 2026-09-14 | 33.48 | 34.32 (2026-10-15) | **2.51%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AOSCR) |
@@ -993,7 +994,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | Canada | **BBD-B.TO** | 2026-08-20 | 2026-12-12 | 348.79 | 356.75 (2026-12-18) | **2.28%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ABBD.B) |
 | US | **DOO** | 2026-08-23 | 2026-08-23 | 66.64 | 68.155 (2026-08-23) | **2.27%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ADOO) |
 | Canada | **CU.TO** | 2026-08-20 | 2026-12-03 | 54.55 | 55.79 (2026-12-15) | **2.27%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ACU) |
-| US | **CASY** | 2026-12-25 | 2026-12-25 | 766.93 | 784.1 (2026-12-25) | **2.24%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACASY) |
+| US | **CASY** | 2026-12-25 | 2026-12-25 | 766.93 | 784.1 (2026-12-25) | **2.24%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACASY) |
 | Canada | **BBD-A.TO** | 2026-12-08 | 2026-12-12 | 347.5 | 355.27 (2026-12-17) | **2.24%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ABBD.A) |
 | US | **CELH** | 2026-12-21 | 2026-12-22 | 34.46 | 35.23 (2026-12-23) | **2.23%** | 2026-12-24 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACELH) |
 | US | **GGB** | 2026-09-08 | 2026-10-05 | 5.126 | 5.24 (2026-10-20) | **2.22%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AGGB) |
@@ -1138,6 +1139,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **SKT** | 2026-11-06 | 2026-11-11 | 39.31 | 39.8 (2026-11-11) | **1.25%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASKT) |
 | US | **ATKR** | 2026-08-20 | 2026-09-08 | 93.808 | 94.96 (2026-10-19) | **1.23%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AATKR) |
 | US | **AMCR** | 2026-08-20 | 2026-08-23 | 48.0 | 48.58 (2026-08-23) | **1.21%** | 2026-08-26 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMCR) |
+| US | **HCXY** | 2026-12-12 | 2026-12-31 | 24.719 | 25.015 (2026-12-31) | **1.2%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AHCXY) |
 | US | **SUN** | 2026-08-23 | 2026-09-16 | 78.0 | 78.93 (2026-09-16) | **1.19%** | 2026-09-18 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASUN) |
 | US | **BST** | 2026-08-20 | 2026-09-08 | 50.778 | 51.38 (2026-10-02) | **1.19%** | 2026-09-24 (BREAKOUT) | 2026-09-29 | 2026-10-01 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ABST) |
 | US | **VTR** | 2026-12-04 | 2026-12-23 | 91.34 | 92.41 (2026-12-28) | **1.17%** | 2026-12-30 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AVTR) |
@@ -1147,7 +1149,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | HK | **0038.HK** | 2026-08-28 | 2026-09-05 | 9.53 | 9.64 (2026-09-08) | **1.15%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0038) |
 | US | **PAYX** | 2026-08-20 | 2026-08-24 | 125.9 | 127.34 (2026-08-31) | **1.14%** | 2026-09-04 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3APAYX) |
 | Canada | **STC.TO** | 2026-11-26 | 2026-12-18 | 7.09 | 7.17 (2026-12-18) | **1.13%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ASTC) |
-| US | **CHEF** | 2026-08-24 | 2026-12-21 | 117.33 | 118.66 (2026-12-29) | **1.13%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACHEF) |
+| US | **CHEF** | 2026-08-24 | 2026-12-21 | 117.33 | 118.66 (2026-12-29) | **1.13%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACHEF) |
 | Canada | **CFP.TO** | 2026-08-20 | 2026-09-16 | 16.07 | 16.25 (2026-09-16) | **1.12%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ACFP) |
 | Canada | **BEP-UN.TO** | 2026-12-16 | 2026-12-21 | 51.65 | 52.23 (2026-12-22) | **1.12%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ABEP.UN) |
 | US | **TAL** | 2026-09-23 | 2026-10-12 | 12.58 | 12.72 (2026-10-12) | **1.11%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATAL) |
@@ -1175,6 +1177,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **WMT** | 2026-10-23 | 2026-11-24 | 131.82 | 133.14 (2026-11-27) | **1.0%** | 2026-12-03 (EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AWMT) |
 | US | **UBS** | 2026-08-20 | 2026-09-03 | 55.15 | 55.7 (2026-09-03) | **1.0%** | 2026-09-08 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUBS) |
 | HK | **0945.HK** | 2026-08-21 | 2026-11-05 | 351.494 | 355.0 (2026-11-05) | **1.0%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0945) |
+| US | **ATHM** | 2026-08-20 | 2026-12-28 | 23.18 | 23.41 (2026-12-31) | **0.99%** | 2026-12-30 (BREAKOUT) | 2026-12-31 | 2026-12-31 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AATHM) |
 | US | **GEF-B** | 2026-08-20 | 2026-10-22 | 113.99 | 115.11 (2026-10-30) | **0.98%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AGEF-B) |
 | US | **APG** | 2026-11-27 | 2026-12-04 | 47.13 | 47.59 (2026-12-04) | **0.98%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAPG) |
 | US | **CG** | 2026-08-20 | 2026-08-23 | 48.9 | 49.37 (2026-08-23) | **0.96%** | 2026-08-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACG) |
@@ -1197,7 +1200,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **ICE** | 2026-11-12 | 2026-12-08 | 180.71 | 182.29 (2026-12-29) | **0.87%** | 2026-12-11 (BREAKOUT) | 2026-12-24 | 2026-12-24 | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AICE) |
 | US | **CCNE** | 2026-09-03 | 2026-11-05 | 35.967 | 36.28 (2026-11-09) | **0.87%** | 2026-11-06 (BREAKOUT) | 2026-11-09 | 2026-11-09 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACCNE) |
 | US | **MAIN** | 2026-08-20 | 2026-12-29 | 59.61 | 60.12 (2026-12-29) | **0.86%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AMAIN) |
-| US | **ANET** | 2026-08-20 | 2026-10-07 | 214.89 | 216.74 (2026-10-09) | **0.86%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AANET) |
 | US | **ELE** | 2026-09-14 | 2026-09-21 | 21.55 | 21.73 (2026-09-21) | **0.84%** | 2026-09-22 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AELE) |
 | US | **LAMR** | 2026-11-02 | 2026-11-10 | 162.09 | 163.419 (2026-11-10) | **0.82%** | 2026-11-19 (BREAKOUT+EMA20) | 2026-11-24 | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ALAMR) |
 | US | **KHC** | 2026-08-20 | 2026-11-27 | 26.275 | 26.49 (2026-11-27) | **0.82%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AKHC) |
@@ -1220,7 +1222,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **WFC** | 2026-08-28 | 2026-09-04 | 89.655 | 90.29 (2026-09-11) | **0.71%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWFC) |
 | US | **VOYA** | 2026-08-20 | 2026-09-04 | 103.85 | 104.59 (2026-11-09) | **0.71%** | 2026-09-08 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AVOYA) |
 | US | **MS-PE** | 2026-12-04 | 2026-12-18 | 25.25 | 25.43 (2026-12-28) | **0.71%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AMS-PE) |
-| US | **HWM** | 2026-12-30 | 2026-12-30 | 243.94 | 245.65 (2026-12-30) | **0.7%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AHWM) |
+| US | **HWM** | 2026-12-30 | 2026-12-30 | 243.94 | 245.65 (2026-12-30) | **0.7%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AHWM) |
 | US | **FBIN** | 2026-12-04 | 2026-12-04 | 49.188 | 49.53 (2026-12-04) | **0.7%** | 2026-12-08 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AFBIN) |
 | Canada | **MRT-UN.TO** | 2026-11-19 | 2026-11-27 | 7.35 | 7.4 (2026-12-02) | **0.68%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AMRT.UN) |
 | Canada | **MARI.TO** | 2026-09-22 | 2026-09-22 | 8.87 | 8.93 (2026-09-22) | **0.68%** | 2026-09-23 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AMARI) |
@@ -1237,7 +1239,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **SKWD** | 2026-11-10 | 2026-11-23 | 64.58 | 65.0 (2026-11-23) | **0.65%** | 2026-12-02 (EMA20) | 2026-12-04 | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASKWD) |
 | US | **OPY** | 2026-08-28 | 2026-09-08 | 123.026 | 123.83 (2026-09-10) | **0.65%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AOPY) |
 | US | **NWSA** | 2026-08-20 | 2026-08-25 | 30.88 | 31.08 (2026-10-23) | **0.65%** | 2026-09-09 (EMA20) | 2026-09-14 | 2026-10-23 | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANWSA) |
-| US | **FSS** | 2026-12-21 | 2026-12-24 | 123.7 | 124.51 (2026-12-24) | **0.65%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AFSS) |
+| US | **FSS** | 2026-12-21 | 2026-12-24 | 123.7 | 124.51 (2026-12-24) | **0.65%** | 2026-12-31 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AFSS) |
 | US | **BAX** | 2026-09-11 | 2026-11-25 | 27.09 | 27.26 (2026-11-25) | **0.63%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ABAX) |
 | HK | **1117.HK** | 2026-09-16 | 2026-09-17 | 1.59 | 1.6 (2026-09-17) | **0.63%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1117) |
 | US | **TTE** | 2026-09-16 | 2026-10-29 | 93.46 | 94.03 (2026-10-29) | **0.61%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATTE) |
@@ -1273,7 +1275,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **EWTX** | 2026-09-17 | 2026-12-03 | 48.4 | 48.63 (2026-12-03) | **0.48%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AEWTX) |
 | HK | **1088.HK** | 2026-08-26 | 2026-08-31 | 46.14 | 46.36 (2026-09-01) | **0.48%** | 2026-09-03 (BREAKOUT) | 2026-09-05 | — | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A1088) |
 | US | **EBAY** | 2026-10-20 | 2026-11-04 | 124.59 | 125.18 (2026-11-04) | **0.47%** | 2026-11-17 (BREAKOUT+EMA20) | 2026-11-18 | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AEBAY) |
-| US | **ATHM** | 2026-08-20 | 2026-12-28 | 23.18 | 23.29 (2026-12-28) | **0.47%** | 2026-12-30 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AATHM) |
 | US | **PFGC** | 2026-11-13 | 2026-12-12 | 112.65 | 113.17 (2026-12-12) | **0.46%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3APFGC) |
 | US | **MFA-PB** | 2026-09-01 | 2026-09-02 | 20.525 | 20.62 (2026-09-02) | **0.46%** | 2026-09-03 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AMFA-PB) |
 | US | **ET** | 2026-08-20 | 2026-09-09 | 21.64 | 21.74 (2026-09-10) | **0.46%** | 2026-09-16 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AET) |
@@ -1289,7 +1290,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | Canada | **WDO.TO** | 2026-08-23 | 2026-09-25 | 36.47 | 36.61 (2026-09-25) | **0.38%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AWDO) |
 | US | **SLMBP** | 2026-09-17 | 2026-09-17 | 74.0 | 74.281 (2026-09-17) | **0.38%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ASLMBP) |
 | US | **GLOP-PB** | 2026-11-03 | 2026-11-13 | 26.23 | 26.33 (2026-12-01) | **0.38%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AGLOP-PB) |
-| US | **AMH-PG** | 2026-12-21 | 2026-12-29 | 20.971 | 21.05 (2026-12-29) | **0.38%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMH-PG) |
+| US | **AMH-PG** | 2026-12-21 | 2026-12-29 | 20.971 | 21.05 (2026-12-29) | **0.38%** | 2026-12-31 (BREAKOUT) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AAMH-PG) |
 | US | **SPB** | 2026-08-20 | 2026-08-25 | 88.65 | 88.98 (2026-08-25) | **0.37%** | 2026-08-31 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASPB) |
 | US | **CSW** | 2026-08-20 | 2026-08-23 | 328.84 | 330.05 (2026-08-23) | **0.37%** | 2026-08-24 (BREAKOUT+EMA20) | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACSW) |
 | US | **BR** | 2026-08-20 | 2026-12-24 | 197.6 | 198.3 (2026-12-24) | **0.35%** | — | — | — | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ABR) |
@@ -1399,10 +1400,10 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **PLMR** | 2026-12-12 (EMA20) | 2026-12-15 | 2026-12-15 | **20.97%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3APLMR) |
 | US | **UGP** | 2026-09-25 (BREAKOUT+EMA20) | 2026-10-02 | 2026-10-02 | **20.94%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUGP) |
 | US | **CRL** | 2026-10-16 (BREAKOUT) | 2026-10-20 | 2026-10-20 | **20.93%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACRL) |
+| US | **ONC** | 2026-10-30 (BREAKOUT) | 2026-11-06 | 2026-11-06 | **20.85%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AONC) |
 | US | **USPH** | 2026-10-27 (BREAKOUT) | 2026-11-04 | 2026-11-04 | **20.76%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AUSPH) |
 | Canada | **X.TO** | 2026-12-03 (BREAKOUT) | 2026-12-04 | 2026-12-04 | **20.51%** | [Open](https://www.tradingview.com/chart/?symbol=TSX%3AX) |
 | US | **HDB** | 2026-12-11 (BREAKOUT) | 2026-12-12 | 2026-12-12 | **20.4%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AHDB) |
-| US | **ONC** | 2026-10-30 (BREAKOUT) | 2026-11-06 | 2026-11-06 | **20.18%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AONC) |
 | US | **CDW** | 2026-10-30 (BREAKOUT+EMA20) | 2026-11-18 | 2026-11-18 | **20.02%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ACDW) |
 | US | **NCNO** | 2026-09-10 (BREAKOUT+EMA20) | 2026-09-14 | 2026-09-14 | **19.97%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANCNO) |
 | Canada | **NWC.TO** | 2026-12-01 (BREAKOUT+EMA20) | 2026-12-11 | 2026-12-11 | **19.96%** | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ANWC) |
@@ -1450,11 +1451,12 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | US | **WAT** | 2026-10-01 (BREAKOUT) | 2026-10-05 | 2026-10-05 | **15.88%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWAT) |
 | HK | **2386.HK** | 2026-10-16 (BREAKOUT) | 2026-12-17 | 2026-12-17 | **15.87%** | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2386) |
 | Canada | **LNF.TO** | 2026-11-17 (BREAKOUT) | 2026-11-25 | 2026-11-25 | **15.84%** | [Open](https://www.tradingview.com/chart/?symbol=TSX%3ALNF) |
+| US | **ZIM** | 2026-09-24 (BREAKOUT) | 2026-10-01 | 2026-10-01 | **15.76%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AZIM) |
 | US | **NVAX** | 2026-10-19 (BREAKOUT+EMA20) | 2026-10-20 | 2026-10-20 | **15.69%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3ANVAX) |
 | US | **ISRG** | 2026-11-03 (BREAKOUT) | 2026-11-04 | 2026-11-04 | **15.68%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AISRG) |
+| US | **VRSN** | 2026-12-10 (BREAKOUT) | 2026-12-15 | 2026-12-15 | **15.5%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVRSN) |
 | US | **WTRG** | 2026-11-23 (BREAKOUT) | 2026-11-24 | 2026-11-24 | **15.41%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AWTRG) |
 | HK | **2648.HK** | 2026-12-24 (BREAKOUT+EMA20) | 2026-12-29 | 2026-12-29 | **15.28%** | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A2648) |
-| US | **VRSN** | 2026-12-10 (BREAKOUT) | 2026-12-15 | 2026-12-15 | **15.22%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVRSN) |
 | US | **SHEL** | 2026-10-01 (BREAKOUT) | 2026-10-06 | 2026-10-06 | **14.97%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASHEL) |
 | US | **TMO** | 2026-10-06 (BREAKOUT) | 2026-10-14 | 2026-10-14 | **14.96%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATMO) |
 | US | **SU** | 2026-10-27 (BREAKOUT) | 2026-10-28 | 2026-10-28 | **14.88%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ASU) |
@@ -1472,7 +1474,6 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | HK | **0939.HK** | 2026-09-25 (EMA20) | 2026-09-28 | 2026-09-28 | **14.1%** | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0939) |
 | US | **VTRS** | 2026-10-23 (BREAKOUT) | 2026-10-28 | 2026-10-28 | **14.06%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AVTRS) |
 | US | **FROG** | 2026-11-24 (BREAKOUT) | 2026-11-27 | 2026-11-27 | **14.01%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFROG) |
-| US | **ZIM** | 2026-09-24 (BREAKOUT) | 2026-10-01 | 2026-10-01 | **13.97%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AZIM) |
 | US | **FIZZ** | 2026-11-19 (BREAKOUT) | 2026-11-20 | 2026-11-20 | **13.84%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AFIZZ) |
 | US | **CTRI** | 2026-12-04 (BREAKOUT) | 2026-12-17 | 2026-12-17 | **13.79%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ACTRI) |
 | US | **OLLI** | 2026-11-20 (BREAKOUT+EMA20) | 2026-11-24 | 2026-11-24 | **13.64%** | [Open](https://www.tradingview.com/chart/?symbol=NASDAQ%3AOLLI) |
@@ -1790,6 +1791,7 @@ Max gain uses the highest **published scanner snapshot price**, not intraday hig
 | HK | **0386.HK** | 2026-11-10 (BREAKOUT) | 2026-11-18 | 2026-11-18 | **1.34%** | [Open](https://www.tradingview.com/chart/?symbol=HKEX%3A0386) |
 | US | **PAC** | 2026-11-18 (BREAKOUT) | 2026-11-26 | 2026-11-26 | **1.27%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3APAC) |
 | US | **BST** | 2026-09-24 (BREAKOUT) | 2026-09-29 | 2026-10-01 | **1.19%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ABST) |
+| US | **ATHM** | 2026-12-30 (BREAKOUT) | 2026-12-31 | 2026-12-31 | **0.99%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AATHM) |
 | US | **NGL-PB** | 2026-08-24 (BREAKOUT) | 2026-10-02 | 2026-12-22 | **0.93%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ANGL-PB) |
 | US | **ETV** | 2026-09-09 (BREAKOUT) | 2026-09-18 | 2026-09-21 | **0.92%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3AETV) |
 | US | **TSLX** | 2026-08-28 (BREAKOUT) | 2026-08-31 | 2026-08-31 | **0.9%** | [Open](https://www.tradingview.com/chart/?symbol=NYSE%3ATSLX) |
