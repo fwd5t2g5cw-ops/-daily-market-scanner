@@ -1,17 +1,17 @@
 category,category_label,market,signals,up10_count,down10_count,both_count
-entry_marker,Entry Marker,US,111,49,82,29
+entry_marker,Entry Marker,US,111,49,81,28
 entry_marker,Entry Marker,Canada,6,0,2,0
 entry_marker,Entry Marker,HK,9,5,6,3
 high_conviction,High Conviction Entry,US,57,27,43,18
-ready_now,Double Reclaim READY NOW,US,473,132,269,72
+ready_now,Double Reclaim READY NOW,US,472,132,266,71
 ready_now,Double Reclaim READY NOW,Canada,69,22,29,11
 ready_now,Double Reclaim READY NOW,HK,77,23,34,10
-reclaim_breakout,Reclaim Breakout,US,778,247,444,113
+reclaim_breakout,Reclaim Breakout,US,775,247,438,112
 reclaim_breakout,Reclaim Breakout,Canada,108,29,51,12
 reclaim_breakout,Reclaim Breakout,HK,132,39,61,19
-pre_entry,Pre-Entry Watch,US,1224,363,763,189
+pre_entry,Pre-Entry Watch,US,1220,362,758,189
 pre_entry,Pre-Entry Watch,Canada,295,90,145,48
 pre_entry,Pre-Entry Watch,HK,134,44,66,20
-compression,Pre-Breakout Compression,US,525,94,248,27
+compression,Pre-Breakout Compression,US,518,93,245,26
 compression,Pre-Breakout Compression,Canada,136,27,32,9
 compression,Pre-Breakout Compression,HK,71,15,14,2
