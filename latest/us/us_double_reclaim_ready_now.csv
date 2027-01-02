@@ -1,3 +1,3 @@
 symbol,status,grade,quality_score,current_price,day_low,breakout_level,ema20_live,ema20_breakout_distance_pct,rs_vs_spy_pct,pct_below_52w_high,breakout_age_days,undercut_vs_breakout_pct,shallow_bonus,headroom_bonus,congestion_score,congestion_status,touched_breakout_today,touched_ema20_today,above_both_now
-TDG,READY_NOW,A,8,1263.74,1252.71,1263.4,1260.612,0.221,19.19,13.62,14,-0.85,1,0,1,FORMING_NOW,True,True,True
-CR,READY_NOW,B,8,224.77,222.49,223.16,224.303,0.512,13.09,4.09,18,-0.3,2,1,1,FORMING_NOW,True,True,True
+TDG,READY_NOW,A,9,1263.74,1252.71,1263.4,1260.878,0.2,20.9,13.62,15,-0.85,1,0,2,FORMING_NOW,True,True,True
+CR,READY_NOW,B,8,224.77,222.49,223.16,224.349,0.533,13.09,4.09,19,-0.3,2,1,1,FORMING_NOW,True,True,True
